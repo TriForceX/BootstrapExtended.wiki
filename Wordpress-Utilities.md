@@ -1,6 +1,6 @@
 # Basic query
 Simple query to get data from. You can append more arguments inline using **&** symbol like **&showposts=4**
-```
+```php
 <?php 
     $my_query = new WP_Query('post_type=custom_post_type_slug&showposts=4');
     while ($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
@@ -15,7 +15,7 @@ Simple query to get data from. You can append more arguments inline using **&** 
 
 # Advanced query
 Complete query to get data from. You can add more arguments in **$my_query_args** array.
-```
+```php
 <?php 
     $my_query_args = array('post_type' => 'custom_post_type_slug',
 			   'showposts' => 4);
@@ -32,7 +32,7 @@ Complete query to get data from. You can add more arguments in **$my_query_args*
 
 # Advanced query + paginated
 Same query as above but enables pagination feature.
-```
+```php
 <?php 
     global $paged;
     $my_query_current = $paged ? $paged : 1;
@@ -50,7 +50,7 @@ Same query as above but enables pagination feature.
 ?>
 ```
 **Note:** Don't use **&showposts** argument with this method: You have to add the instruction though **functions.php**. You can set the posts per page, order, etc...
-```
+```php
 //Posts data based on content type
 function custom_posts_per_page($query)
 {
