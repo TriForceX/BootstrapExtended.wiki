@@ -57,7 +57,7 @@ function custom_posts_per_page($query)
     if(!is_admin()){
         switch ($query->query_vars['post_type'])
         {
-            case 'custom_post_type_name':
+            case 'custom_post_type_slug':
                 $query->query_vars['posts_per_page'] = 6;
                 $query->query_vars['order'] = 'DESC';
                 $query->query_vars['orderby'] = 'date';
