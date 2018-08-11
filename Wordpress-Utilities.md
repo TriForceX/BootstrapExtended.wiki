@@ -30,7 +30,7 @@ Complete query to get data from. You can add more arguments in **$my_query_args*
 ?>
 ```
 
-# Advanced query + paginated
+# Advanced query + paged
 Same query as above but enables pagination feature.
 ```php
 <?php 
