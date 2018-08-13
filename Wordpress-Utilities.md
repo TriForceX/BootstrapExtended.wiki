@@ -116,5 +116,12 @@ The code snippets below are to use inside query posts.
 
 Code | Description
 ------------ | ------------
-<?php echo get_the_title(); ?> | Post title
-<?php echo get_the_content(); ?> | Post content
+`<?php echo get_the_title(); ?>` | Post title
+`<?php echo get_the_content(); ?>` | Post content
+`<?php echo get_the_excerpt(); ?>` | Post excerpt
+`<?php echo get_permalink(); ?>` | Post permanent URL
+`<?php echo get_post_field('custom_field_slug', $post->ID); ?>` | Post custom field
+`<?php echo apply_filters('the_content', get_post_field('custom_field_slug', $post->ID)); ?>` | Post custom field + Content filter
+`<?php echo imageFeatured($post->ID, 'size'); ?>` | Image featured (Sizes are: thumbnail, medium, large, full)
+`<?php echo imageFeaturedData('image_field_slug',$post->ID); ?>` | Image featured field
+`<?php echo imageFeaturedSize('property',$post->ID); ?>` | Image featured size (Properties are: width, height
