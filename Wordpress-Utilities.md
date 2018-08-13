@@ -112,10 +112,11 @@ add_filter('pre_get_posts', 'custom_posts_per_page');
 ```
 
 # Content Stuff
-The code snippets below are to use inside query posts.
+The code snippets below are to use inside query posts or pages.
 
 Function | Description
 ------------ | ------------
+`<?php echo get_the_title(); ?>` | Post title
 `<?php echo get_the_title(); ?>` | Post title
 `<?php echo get_the_content(); ?>` | Post content
 `<?php echo get_the_excerpt(); ?>` | Post excerpt
@@ -123,6 +124,7 @@ Function | Description
 `<?php echo get_permalink(); ?>` | Post permanent URL
 `<?php echo get_post_field('custom_field_slug', $post->ID); ?>` | Post custom field
 `<?php echo apply_filters('the_content', get_post_field('custom_field_slug', $post->ID)); ?>` | Post custom field + Content filter
+`<?php echo do_shortcode('[plugin_slug]'); ?>` | Use shortcode
 `<?php echo featuredImg($post->ID, 'size'); ?>` | Featured image (thumbnail, medium, large, full)
 `<?php echo featuredImgSize('property',$post->ID); ?>` | Featured image size (width, height)
 `<?php echo featuredImgField('image_field_slug',$post->ID); ?>` | Featured image field
