@@ -106,5 +106,5 @@ function custom_posts_per_page($query)
         return $query;
     }
 }
-add_filter( 'pre_get_posts', 'custom_posts_per_page' );
+add_filter('pre_get_posts', 'custom_posts_per_page');
 ```
