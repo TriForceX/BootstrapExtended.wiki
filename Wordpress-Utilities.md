@@ -29,7 +29,7 @@ If you want to add a place to show when there's no content _(posts)_ you need ad
     else:
 ?>
 
-... No Posts Founds Stuff ...
+... No Posts Stuff ...
 
 <?php 
     endif;
