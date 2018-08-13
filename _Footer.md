@@ -1,1 +1,1 @@
-Some code snippets, functions, and stuff are to use with this **WebsiteBase** project.
+Some code snippets, functions, and stuff should be used with **WebsiteBase** project. Anyways you can get only the things you want to use in your own proyecto, every function is standalone.
