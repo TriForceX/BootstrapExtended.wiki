@@ -142,4 +142,4 @@ Function | Description
 `<?php echo get_option('blogauthor'); ?>` | Site author
 `<?php echo get_option('blogkeywords'); ?>` | Custom site keywords
 `<?php echo get_option('blognavcolor'); ?>` | Custom site nav color
-`<?php echo get_option('blognavcolorapple'); ?>` | Custom site nav color (Apple devices)
+`<?php echo get_option('blognavcolorapple'); ?>` | Custom site nav color (Apple)
