@@ -59,7 +59,7 @@ if($my_query->found_posts > $my_query->query_vars['posts_per_page'])
 	//Current page
 	for($num = 1; $num <= $my_query->max_num_pages; $num++)
 	{
-		echo '<li class="'.($num == $my_query_page ? 'active' : '').'"><a href="'.get_pagenum_link($num).'">'.$num.'</a></li>';
+		echo '<a href="'.get_pagenum_link($num).'" class="'.($num == $my_query_page ? 'active' : '').'">'.$num.'</a>';
 	}
 	//Next page
 	echo '<a href="'.$botonSiguiente.'">&raquo;</a>';
