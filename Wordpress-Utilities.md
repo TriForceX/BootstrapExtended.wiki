@@ -110,3 +110,11 @@ function custom_posts_per_page($query)
 }
 add_filter('pre_get_posts', 'custom_posts_per_page');
 ```
+
+# Content Stuff
+The code snippets below are to use inside query posts.
+Code | Description
+------------ | ------------
+<?php echo get_the_title(); ?> | Post title
+<?php echo get_the_content(); ?> | Post content
+<?php echo apply_filters('the_content', get_the_content(); ?> | Post content + content filter (pharagraphs)
