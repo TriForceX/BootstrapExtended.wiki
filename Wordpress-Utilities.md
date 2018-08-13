@@ -55,14 +55,14 @@ if($my_query->found_posts > $my_query->query_vars['posts_per_page'])
 	$my_query_page_next = get_pagenum_link(($my_query_page+1 <= $my_query->max_num_pages ? $my_query_page+1 : $my_query->max_num_pages));
 	
 	//Prev page
-	echo '<a href="'.$botonAnterior.'">&laquo;</a>';
+	echo '<a href="'.$my_query_page_prev.'">&laquo;</a>';
 	//Current page
 	for($num = 1; $num <= $my_query->max_num_pages; $num++)
 	{
 		echo '<a href="'.get_pagenum_link($num).'" class="'.($num == $my_query_page ? 'active' : '').'">'.$num.'</a>';
 	}
 	//Next page
-	echo '<a href="'.$botonSiguiente.'">&raquo;</a>';
+	echo '<a href="'.$my_query_page_next.'">&raquo;</a>';
 	
 	wp_reset_postdata();
 }
