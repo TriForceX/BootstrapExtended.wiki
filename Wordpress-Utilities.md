@@ -117,7 +117,6 @@ The code snippets below are to use inside query posts or pages.
 Function | Description
 ------------ | ------------
 `<?php echo get_the_title(); ?>` | Post title
-`<?php echo get_the_title(); ?>` | Post title
 `<?php echo get_the_content(); ?>` | Post content
 `<?php echo get_the_excerpt(); ?>` | Post excerpt
 `<?php echo get_the_time('d-m-Y'); ?>` | Date format
@@ -128,3 +127,19 @@ Function | Description
 `<?php echo featuredImg($post->ID, 'size'); ?>` | Featured image (thumbnail, medium, large, full)
 `<?php echo featuredImgSize('property',$post->ID); ?>` | Featured image size (width, height)
 `<?php echo featuredImgField('image_field_slug',$post->ID); ?>` | Featured image field
+
+# Global Stuff
+The code snippets below are from main Wordpress data.
+
+Function | Description
+------------ | ------------
+`<?php echo get_home_url(); ?>` | Home URL
+`<?php echo get_bloginfo('url'); ?>` | Main URL
+`<?php echo get_bloginfo('template_url'); ?>` | Theme URL
+`<?php echo get_bloginfo('language'); ?>` | Theme URL
+`<?php echo get_option('blogname'); ?>` | Site name
+`<?php echo get_option('blogdescription'); ?>` | Site description
+`<?php echo get_option('blogauthor'); ?>` | Site author
+`<?php echo get_option('blogkeywords'); ?>` | Custom site keywords
+`<?php echo get_option('blognavcolor'); ?>` | Custom site nav color
+`<?php echo get_option('blognavcolorapple'); ?>` | Custom site nav color (Apple devices)
