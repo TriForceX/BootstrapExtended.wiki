@@ -12,7 +12,7 @@ Simple query to get data from. You can append more arguments inline using **&** 
     endwhile; 
 ?>
 ```
-**Note:** If you want to add a place to show when there's no content (posts) you need add the _have_posts()_ conditional between the _while_. For example:
+**Note:** If you want to add a place to show when there's no content _(posts)_ you need add the **_have_posts()_** conditional between the **_while_**. For example:
 ```php
 <?php 
     $my_query = new WP_Query('post_type=custom_post_type_slug&showposts=4');
