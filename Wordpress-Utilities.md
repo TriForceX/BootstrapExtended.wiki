@@ -12,6 +12,27 @@ Simple query to get data from. You can append more arguments inline using **&** 
     endwhile; 
 ?>
 ```
+**Note:** If you want to add a place to show when there's no content (posts) you need add the _have_posts()_ conditional between the _while_. For example:
+```php
+<?php 
+    $my_query = new WP_Query('post_type=custom_post_type_slug&showposts=4');
+    if($my_query->have_posts()):
+    while ($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
+?>
+
+... Custom Stuff ...
+
+<?php 
+    endwhile;
+    else:
+?>
+
+... No Posts Founds Stuff ...
+
+<?php 
+    endif;
+?>
+```
 
 # Advanced query
 Complete query to get data from. You can add more arguments in **$my_query_args** array.
