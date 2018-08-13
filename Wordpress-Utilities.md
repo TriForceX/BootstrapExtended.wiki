@@ -1,5 +1,5 @@
 # Basic query
-Simple query to get data from. You can append more arguments inline using **&** symbol like **&showposts=4**
+Simple query to get data from a post or page. You can append more arguments inline using **&** symbol like **&variable=value**
 ```php
 <?php 
     $my_query = new WP_Query('post_type=custom_post_type_slug&showposts=4');
@@ -37,7 +37,7 @@ If you want to add a place to show when there's no content _(posts)_ you need ad
 ```
 
 # Advanced query
-Array query to get data from. You can add more arguments in **$my_query_args** array.
+Query to get data from a post or page. You can add more arguments in **$my_query_args** array.
 ```php
 <?php 
     $my_query_args = array('post_type' => 'custom_post_type_slug',
@@ -114,14 +114,15 @@ add_filter('pre_get_posts', 'custom_posts_per_page');
 # Content Stuff
 The code snippets below are to use inside query posts.
 
-Code | Description
+Function | Description
 ------------ | ------------
 `<?php echo get_the_title(); ?>` | Post title
 `<?php echo get_the_content(); ?>` | Post content
 `<?php echo get_the_excerpt(); ?>` | Post excerpt
+`<?php echo get_the_time('d-m-Y'); ?>` | Date format
 `<?php echo get_permalink(); ?>` | Post permanent URL
 `<?php echo get_post_field('custom_field_slug', $post->ID); ?>` | Post custom field
 `<?php echo apply_filters('the_content', get_post_field('custom_field_slug', $post->ID)); ?>` | Post custom field + Content filter
-`<?php echo imageFeatured($post->ID, 'size'); ?>` | Image featured (Sizes are: thumbnail, medium, large, full)
-`<?php echo imageFeaturedData('image_field_slug',$post->ID); ?>` | Image featured field
-`<?php echo imageFeaturedSize('property',$post->ID); ?>` | Image featured size (Properties are: width, height
+`<?php echo featuredImg($post->ID, 'size'); ?>` | Featured image (thumbnail, medium, large, full)
+`<?php echo featuredImgSize('property',$post->ID); ?>` | Featured image size (width, height)
+`<?php echo featuredImgField('image_field_slug',$post->ID); ?>` | Featured image field
