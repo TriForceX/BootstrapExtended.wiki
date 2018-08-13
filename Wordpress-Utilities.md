@@ -35,10 +35,9 @@ Same query as above but enables pagination feature.
 ```php
 <?php 
     global $paged;
-    $my_query_current = $paged ? $paged : 1;
-    $my_query_args = array('paged' 	=> $my_query_current,
-			   'post_type'	=> 'custom_post_type_slug',
-			   'showposts'	=> 4);
+    $my_query_page = $paged ? $paged : 1;
+    $my_query_args = array('paged' 	=> $my_query_page,
+			   'post_type'	=> 'custom_post_type_slug');
     $my_query = new WP_Query($my_query_args);
     while ($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
 ?>
@@ -47,6 +46,26 @@ Same query as above but enables pagination feature.
 
 <?php 
     endwhile; 
+?>
+
+<?php
+if($my_query->found_posts > $my_query->query_vars['posts_per_page'])
+{
+	$my_query_page_prev = get_pagenum_link(($my_query_page-1 > 0 ? $my_query_page-1 : 1));
+	$my_query_page_next = get_pagenum_link(($my_query_page+1 <= $my_query->max_num_pages ? $my_query_page+1 : $my_query->max_num_pages));
+	
+	//Prev page
+	echo '<a href="'.$botonAnterior.'">&laquo;</a>';
+	//Current page
+	for($num = 1; $num <= $my_query->max_num_pages; $num++)
+	{
+		echo '<li class="'.($num == $my_query_page ? 'active' : '').'"><a href="'.get_pagenum_link($num).'">'.$num.'</a></li>';
+	}
+	//Next page
+	echo '<a href="'.$botonSiguiente.'">&raquo;</a>';
+	
+	wp_reset_postdata();
+}
 ?>
 ```
 **Note:** Don't use **&showposts** argument with this method: You have to add the instruction though **functions.php**. You can set the posts per page, order, etc...
