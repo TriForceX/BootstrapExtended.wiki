@@ -146,7 +146,7 @@ Function | Description
 
 # Share post social
 Basic code to share posts on social networks.
-```php
+```html
 <!-- Facebook Share -->
 <a href="https://www.facebook.com/sharer.php?u=<?php echo get_permalink(); ?>">
 	Share on Facebook
