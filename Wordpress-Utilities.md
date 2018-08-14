@@ -122,7 +122,7 @@ Function | Description
 `<?php echo get_the_time('d-m-Y'); ?>` | Date format
 `<?php echo get_permalink(); ?>` | Post permanent URL
 `<?php echo get_post_field('custom_field_slug', $post->ID); ?>` | Post custom field
-<sub>`<?php echo apply_filters('the_content', get_post_field('custom_field_slug', $post->ID)); ?>`</sub> | Post custom field + Content filter
+`<?php echo apply_filters('the_content', get_post_field('custom_field_slug', $post->ID)); ?>` | Post custom field + Content filter
 `<?php echo do_shortcode('[plugin_slug]'); ?>` | Use shortcode
 `<?php echo featuredImg($post->ID, 'size'); ?>` | Featured image (thumbnail, medium, large, full)
 `<?php echo featuredImgSize('property',$post->ID); ?>` | Featured image size (width, height)
