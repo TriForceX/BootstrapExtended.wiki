@@ -1,5 +1,5 @@
 # Basic query
-Simple query to get data from a post or page. You can append more arguments inline using **&** symbol like **&variable=value**
+Simple query to get data from a post or page. You can append more arguments inline using **&** symbol like **&variable=value**.
 ```php
 <?php 
     $my_query = new WP_Query('post_type=custom_post_type_slug&showposts=4');
@@ -143,3 +143,24 @@ Function | Description
 `<?php echo get_option('blogkeywords'); ?>` | Custom site keywords
 `<?php echo get_option('blognavcolor'); ?>` | Custom site nav color
 `<?php echo get_option('blognavcolorapple'); ?>` | Custom site nav color (Apple)
+
+# Share post social
+Basic code to share posts on social networks.
+```php
+<!-- Facebook Share -->
+<a href="https://www.facebook.com/sharer.php?u=<?php echo get_permalink(); ?>">
+	Share on Facebook
+</a>
+<!-- Twitter Share -->
+<a href="https://twitter.com/intent/tweet?original_referer=<?php echo get_permalink(); ?>&text=<?php echo urlencode(get_the_title()); ?>&url=<?php echo get_permalink(); ?>&via=<?php echo get_option('blogname'); ?>">
+	Share on Twitter
+</a>
+<!-- Google+ Share -->
+<a href="https://plus.google.com/share?url=<?php echo get_permalink(); ?>">
+	Share on Google+
+</a>
+<!-- Whatsapp Share -->
+<a href="whatsapp://send?text=<?php echo urlencode(get_the_title()); ?> &raquo; <?php echo get_permalink(); ?>">
+	Share on Whatsapp
+</a>
+```
