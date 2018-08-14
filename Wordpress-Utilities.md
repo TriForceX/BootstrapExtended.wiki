@@ -143,8 +143,3 @@ Function | Description
 `<?php echo get_option('blogkeywords'); ?>` | Custom site keywords
 `<?php echo get_option('blognavcolor'); ?>` | Custom site nav color
 `<?php echo get_option('blognavcolorapple'); ?>` | Custom site nav color (Apple)
-
-| | |
-|-|-|
-|**Code**| `<?php echo apply_filters('the_content', get_post_field('custom_field_slug', $post->ID)); ?>`
-|**Desc**| Value2
