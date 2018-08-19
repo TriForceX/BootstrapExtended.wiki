@@ -114,22 +114,95 @@ add_filter('pre_get_posts', 'custom_posts_per_page');
 # Content Stuff
 The code snippets below are to use inside query posts or pages.
 
-Function | Description
------------- | ------------
-`<?php echo get_the_title(); ?>` | Post title
-`<?php echo get_the_content(); ?>` | Post content
-`<?php echo get_the_excerpt(); ?>` | Post excerpt
-`<?php echo get_the_time('d-m-Y'); ?>` | Date format
-`<?php echo get_permalink(); ?>` | Post permanent URL
-`<?php echo get_post_field('custom_field_slug', $post->ID); ?>` | Post custom field
-`<?php echo apply_filters('the_content', get_post_field('custom_field_slug', $post->ID)); ?>` | Post custom field + Content filter
-`<?php echo do_shortcode('[plugin_slug]'); ?>` | Use shortcode
-`<?php echo featuredImg($post->ID, 'size'); ?>` | Featured image (thumbnail, medium, large, full)
-`<?php echo featuredImgSize('property',$post->ID); ?>` | Featured image size (width, height)
-`<?php echo featuredImgField('image_field_slug',$post->ID); ?>` | Featured image field
+* **Post title**
+```php
+<?php echo get_the_title(); ?>
+```
+* **Post content**
+```php
+<?php echo get_the_content(); ?>
+```
+* **Post excerpt**
+```php
+<?php echo get_the_excerpt(); ?>
+```
+* **Date format**
+```php
+<?php echo get_the_time('d-m-Y'); ?>
+```
+* **Post permanent link**
+```php
+<?php echo get_permalink(); ?>
+```
+* **Post custom field**
+```php
+<?php echo get_post_field('custom_field_slug', $post->ID); ?>
+```
+* **Post custom field + Content filter**
+```php
+<?php echo apply_filters('the_content', get_post_field('custom_field_slug', $post->ID)); ?>
+```
+* **Use shortcode**
+```php
+<?php echo do_shortcode('[plugin_slug]'); ?>
+```
+* **Featured image (thumbnail, medium, large, full)**
+```php
+<?php echo featuredImg($post->ID, 'size'); ?>
+```
+* **Featured image size (width, height)**
+```php
+<?php echo featuredImgSize('property',$post->ID); ?>
+```
+* **Featured image field (title, alt, etc...)**
+```php
+<?php echo featuredImgField('image_field_slug',$post->ID); ?>
+```
+
 
 # Global Stuff
 The code snippets below are from main Wordpress data.
+
+* ****
+```php
+
+```
+* ****
+```php
+
+```
+* ****
+```php
+
+```
+* ****
+```php
+
+```
+* ****
+```php
+
+```
+* ****
+```php
+
+```
+* ****
+```php
+
+```
+* ****
+```php
+
+```
+* ****
+```php
+
+```
+* ****
+```php
+
+```
 
 Function | Description
 ------------ | ------------
