@@ -170,28 +170,28 @@ Basic code to get all taxonomy list.
 ```php
 <?php
 	$my_taxonomy_query = array(
-				'taxonomy'	=> 'custom_taxonomy_slug',
-				'order'		=> 'ASC',
-				'orderby'	=> 'title',
-				'show_count'	=> $show_count,
-				'pad_counts'	=> $pad_counts,
-				'hierarchical'	=> $hierarchical,
-				'title_li'	=> $title,
-				'hide_empty'	=> $empty
-				);
+				   'taxonomy'	=> 'custom_taxonomy_slug',
+				   'order'		=> 'ASC',
+				   'orderby'	=> 'title',
+				   'show_count'	=> $show_count,
+				   'pad_counts'	=> $pad_counts,
+				   'hierarchical'	=> $hierarchical,
+				   'title_li'	=> $title,
+				   'hide_empty'	=> $empty
+				   );
 
 	$my_taxonomy_list = get_categories($my_taxonomy_query); 
 
 	if($my_taxonomy_list):
-	foreach($my_taxonomy_list as $my_taxonomy): 
+		foreach($my_taxonomy_list as $my_taxonomy): 
 ?>
-	<!-- Item -->
-	<a href="<?php echo get_home_url(); ?>/custom-page/<?php echo $my_taxonomy->slug; ?>">
-		<?php echo $my_taxonomy->name; ?>
-	</a>
-	<!-- Item -->
+		<!-- Item -->
+		<a href="<?php echo get_home_url(); ?>/custom-page/<?php echo $my_taxonomy->slug; ?>">
+			<?php echo $my_taxonomy->name; ?>
+		</a>
+		<!-- Item -->
 <?php 
-	endforeach;
+		endforeach;
 	else:
 ?>
 
