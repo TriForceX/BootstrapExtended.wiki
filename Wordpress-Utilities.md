@@ -160,62 +160,49 @@ The code snippets below are to use inside query posts or pages.
 ```
 
 
-# Global Stuff
+# Site Stuff
 The code snippets below are from main Wordpress data.
 
-* ****
+* **Home URL**
 ```php
-
+<?php echo get_home_url(); ?>
 ```
-* ****
+* **Main URL**
 ```php
-
+<?php echo get_bloginfo('url'); ?>
 ```
-* ****
+* **Template URL**
 ```php
-
+<?php echo get_bloginfo('template_url'); ?>
 ```
-* ****
+* **Site language**
 ```php
-
+<?php echo get_bloginfo('language'); ?>
 ```
-* ****
+* **Site title**
 ```php
-
+<?php echo get_option('blogname'); ?>
 ```
-* ****
+* **Site description**
 ```php
-
+<?php echo get_option('blogdescription'); ?>
 ```
-* ****
+* **Site author**
 ```php
-
+<?php echo get_option('blogauthor'); ?>
 ```
-* ****
+* **Custom site keywords**
 ```php
-
+<?php echo get_option('blogkeywords'); ?>
 ```
-* ****
+* **Custom site nav color**
 ```php
-
+<?php echo get_option('blognavcolor'); ?>
 ```
-* ****
+* **Custom site nav color (Apple devices)**
 ```php
-
+<?php echo get_option('blognavcolorapple'); ?>
 ```
-
-Function | Description
------------- | ------------
-`<?php echo get_home_url(); ?>` | Home URL
-`<?php echo get_bloginfo('url'); ?>` | Main URL
-`<?php echo get_bloginfo('template_url'); ?>` | Theme URL
-`<?php echo get_bloginfo('language'); ?>` | Theme URL
-`<?php echo get_option('blogname'); ?>` | Site name
-`<?php echo get_option('blogdescription'); ?>` | Site description
-`<?php echo get_option('blogauthor'); ?>` | Site author
-`<?php echo get_option('blogkeywords'); ?>` | Custom site keywords
-`<?php echo get_option('blognavcolor'); ?>` | Custom site nav color
-`<?php echo get_option('blognavcolorapple'); ?>` | Custom site nav color (Apple)
 
 # Share post social
 Basic code to share posts on social networks.
