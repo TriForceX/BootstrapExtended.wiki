@@ -186,7 +186,7 @@ Basic code to get all taxonomy list.
 		foreach($my_taxonomy_list as $my_taxonomy): 
 ?>
 		<!-- Item -->
-		<a href="<?php echo get_home_url(); ?>/custom-page/<?php echo $my_taxonomy->slug; ?>">
+		<a href="<?php echo get_bloginfo('url'); ?>/custom-page/<?php echo $my_taxonomy->slug; ?>">
 			<?php echo $my_taxonomy->name; ?>
 		</a>
 		<!-- Item -->
