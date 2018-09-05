@@ -16,6 +16,7 @@
   * [[Main|wordpress-main]]
   * [[Htaccess|wordpress-htaccess]]
 * [[Layout Overview|wordpress-layout-overview]]
+* [[Plugin Usage|wordpress-plugin-usage]]
 
 **Laravel**
 * [[Configuration|laravel-configuration]]
