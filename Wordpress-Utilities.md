@@ -152,11 +152,11 @@ The code snippets below are to use inside query posts or pages.
 ```
 * **Featured image size (width, height)**
 ```php
-<?php echo featuredImgSize('property',$post->ID); ?>
+<?php echo featuredImgSize($post->ID, 'property'); ?>
 ```
 * **Featured image field (title, alt, etc...)**
 ```php
-<?php echo featuredImgField('image_field_slug',$post->ID); ?>
+<?php echo featuredImgField($post->ID, 'image_field_slug'); ?>
 ```
 
 
