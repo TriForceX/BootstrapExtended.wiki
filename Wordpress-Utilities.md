@@ -261,3 +261,40 @@ Basic code to get all taxonomy list.
 	endif;
 ?>
 ```
+
+# Custom nav menu
+Basic code to get a nav menu.
+```php
+<?php
+	//Menu parameters
+	$mainMenuParameters = array(
+		'theme_location'	=> 'header-menu',
+		'menu'            	=> 'Principal',
+		'container'       	=> 'div',
+		'container_class' 	=> 'items text-center',
+		'container_id'    	=> false,
+		'menu_class'      	=> 'menu',
+		'menu_id'         	=> false,
+		'echo'            	=> false,
+		'fallback_cb'     	=> 'wp_page_menu',
+		'before'          	=> false,
+		'after'           	=> false,
+		'link_before'     	=> false,
+		'link_after'      	=> false,
+		'items_wrap'      	=> '%3$s',
+		'depth'           	=> 0,
+		'walker'          	=> false,
+	);
+	
+	//Menu function
+	$mainMenuGet = wp_nav_menu($mainMenuParameters);
+	//Menu ul and li replaced by div
+	$mainMenuGet = preg_replace('/<ul|<li/', '<div', $mainMenuGet);
+	$mainMenuGet = preg_replace('/<\/ul|<\/li/', '</div', $mainMenuGet);
+	//Menu remove spaces between tags
+	$mainMenuGet = preg_replace('/(\>)\s*(\<)/m', '$1$2', $mainMenuGet);
+	
+	//Show menu
+	echo $mainMenuGet;
+?>
+```
