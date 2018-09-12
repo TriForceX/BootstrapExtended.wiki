@@ -274,6 +274,7 @@ function register_custom_menus()
 		)
 	);
 }
+add_action('init', 'register_custom_menus');
 ```
 Next you should call it in your template like this:
 ```php
