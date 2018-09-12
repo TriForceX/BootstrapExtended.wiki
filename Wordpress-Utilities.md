@@ -302,7 +302,7 @@ Next you should create the menu in **Wordpress -> Apperance -> Menus**, create a
 	//Menu function
 	$mainMenuGet = wp_nav_menu($mainMenuParams);
 
-	//Menu ul and li replaced by div (optional)
+	//Menu ul and li replaced by div tags (optional)
 	$mainMenuGet = preg_replace('/<ul|<li/', '<div', $mainMenuGet);
 	$mainMenuGet = preg_replace('/<\/ul|<\/li/', '</div', $mainMenuGet);
 
