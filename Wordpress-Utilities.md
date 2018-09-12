@@ -263,35 +263,49 @@ Basic code to get all taxonomy list.
 ```
 
 # Custom nav menu
-Basic code to get a nav menu.
+Basic code to get a nav menu. First you have to add the main widget function to create one (in functions.php):
+```php
+//Register custom menus
+function register_custom_menus()
+{
+	register_nav_menus(
+		array(
+			'header-menu'	=> __('Header Menu'),x
+		)
+	);
+}
+```
+Next you should call it in your template like this:
 ```php
 <?php
 	//Menu parameters
-	$mainMenuParameters = array(
-		'theme_location'	=> 'header-menu',
-		'menu'            	=> 'Principal',
-		'container'       	=> 'div',
-		'container_class' 	=> 'items text-center',
-		'container_id'    	=> false,
-		'menu_class'      	=> 'menu',
-		'menu_id'         	=> false,
-		'echo'            	=> false,
-		'fallback_cb'     	=> 'wp_page_menu',
-		'before'          	=> false,
-		'after'           	=> false,
-		'link_before'     	=> false,
-		'link_after'      	=> false,
-		'items_wrap'      	=> '%3$s',
-		'depth'           	=> 0,
-		'walker'          	=> false,
-	);
+	$mainMenuParams = array(
+				'theme_location'	=> 'header-menu',
+				'menu'            	=> 'Main Menu',
+				'container'       	=> 'div',
+				'container_class' 	=> 'items text-center',
+				'container_id'    	=> false,
+				'menu_class'      	=> 'menu',
+				'menu_id'         	=> false,
+				'echo'            	=> false,
+				'fallback_cb'     	=> 'wp_page_menu',
+				'before'          	=> false,
+				'after'           	=> false,
+				'link_before'     	=> false,
+				'link_after'      	=> false,
+				'items_wrap'      	=> '%3$s',
+				'depth'           	=> 0,
+				'walker'          	=> false,
+				);
 	
 	//Menu function
-	$mainMenuGet = wp_nav_menu($mainMenuParameters);
-	//Menu ul and li replaced by div
+	$mainMenuGet = wp_nav_menu($mainMenuParams);
+
+	//Menu ul and li replaced by div (optional)
 	$mainMenuGet = preg_replace('/<ul|<li/', '<div', $mainMenuGet);
 	$mainMenuGet = preg_replace('/<\/ul|<\/li/', '</div', $mainMenuGet);
-	//Menu remove spaces between tags
+
+	//Menu remove spaces between tags (optional)
 	$mainMenuGet = preg_replace('/(\>)\s*(\<)/m', '$1$2', $mainMenuGet);
 	
 	//Show menu
