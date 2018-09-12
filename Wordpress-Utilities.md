@@ -284,7 +284,7 @@ Next you should call it in your template like this:
 				'theme_location'	=> 'header-menu',
 				'menu'            	=> 'Main Menu',
 				'container'       	=> 'div',
-				'container_class' 	=> 'items text-center',
+				'container_class' 	=> 'custom-header-menu',
 				'container_id'    	=> false,
 				'menu_class'      	=> 'menu',
 				'menu_id'         	=> false,
