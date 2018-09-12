@@ -276,7 +276,7 @@ function register_custom_menus()
 }
 add_action('init', 'register_custom_menus');
 ```
-Next you should create the menu in **Wordpress -> Apperance -> Menus**, create a menu name like _Main Menu_ and add their pages. After call it in your template like this:
+Next you should create the menu in **Wordpress->Apperance->Menus**, create a menu name like _Main Menu_ and add their pages. After call it in your template like this:
 ```php
 <?php
 	//Menu parameters
