@@ -283,11 +283,11 @@ Next you should create the menu in **Wordpress -> Apperance -> Menus**, create a
 	$mainMenuParams = array(
 				'theme_location'	=> 'header-menu',
 				'menu'            	=> 'Main Menu',
+				'menu_class'      	=> 'menu',
+				'menu_id'         	=> false,
 				'container'       	=> 'div',
 				'container_class' 	=> 'custom-header-menu',
 				'container_id'    	=> false,
-				'menu_class'      	=> 'menu',
-				'menu_id'         	=> false,
 				'echo'            	=> false,
 				'fallback_cb'     	=> 'wp_page_menu',
 				'before'          	=> false,
