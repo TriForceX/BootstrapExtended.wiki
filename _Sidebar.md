@@ -6,7 +6,7 @@
   * [[PHP|base-php]]
 
 **Standalone**
-* [[Configuration|standalone-configuration]]
+* [[Configuration|#]]
   * [[Main|standalone-main]]
   * [[Htaccess|standalone-htaccess]]
 * [[Layout Overview|standalone-layout-overview]]
