@@ -91,7 +91,7 @@ if($my_query->found_posts > $my_query->query_vars['posts_per_page'])
 }
 ?>
 ```
-**Note:** Don't use **&showposts** argument with this method. You have to add the options though **functions.php** to set the posts per page, order, etc...
+**Note:** Don't use **&showposts** argument with this method. You have to add the options through **functions.php** to set the posts per page, order, etc...
 ```php
 //Posts data based on content type
 function custom_posts_per_page($query)
