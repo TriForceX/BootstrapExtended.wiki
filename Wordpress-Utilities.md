@@ -237,10 +237,10 @@ function custom_widgets_init()
 }
 add_action('widgets_init', 'custom_widgets_init');
 ```
-**Note:** The next code is a sidebar template in the case you want to use custom code. It should be called **sidebar-example.php**:
+**Note 1:** The next code is a sidebar template in the case you want to use custom code. It should be called **sidebar-example.php**:
 ```php
 <?php dynamic_sidebar('sidebar-example'); ?>
-<?php wp_reset_postdata(); ?>
+<?php wp_reset_postdata(); //Use this in case of WP QUery usage ?>
 
 ... Custom Stuff ...
 ```
