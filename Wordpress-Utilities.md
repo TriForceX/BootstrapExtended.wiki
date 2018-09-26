@@ -213,6 +213,10 @@ The code snippets below are from main Wordpress data.
 ```php
 <?php echo get_option('blognavcolorapple'); ?>
 ```
+* **Get custom sidebar**
+```php
+<?php get_sidebar('custom-sidebar-slug'); ?>
+```
 
 # Share post social
 Basic code to share posts on social networks.
