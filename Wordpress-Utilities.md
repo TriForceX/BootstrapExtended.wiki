@@ -156,6 +156,18 @@ The code snippets below are to use inside query posts or pages.
 ```php
 <?php echo do_shortcode('[plugin_slug]'); ?>
 ```
+* **Get the id by name**
+```php
+<?php echo get_id_by_name('slug'); ?>
+```
+* **Get post_type data (label, name, description, etc...)**
+```php
+<?php echo get_post_type_data('type', 'name'); ?>
+```
+* **Get taxonomy data (term_id, name, slug, etc...)**
+```php
+<?php echo get_taxonomy_data('type', 'taxonomy', 'id'); ?>
+```
 * **Featured image (thumbnail, medium, large, full)**
 ```php
 <?php echo featuredImg($post->ID, 'size'); ?>
