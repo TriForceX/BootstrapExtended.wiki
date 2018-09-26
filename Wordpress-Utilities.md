@@ -215,10 +215,36 @@ The code snippets below are from main Wordpress data.
 ```
 * **Get custom sidebar**
 ```php
-<?php get_sidebar('custom-sidebar-slug'); ?>
+<?php get_sidebar('slug'); ?>
 ```
 
-# Share post social
+# Custom Sidebar
+You have to add the sidebar through **functions.php** to create the sidebar.
+```php
+//Register widgets and sidebars
+function custom_widgets_init()
+{
+	//Sidebar
+	register_sidebar(array(
+		'name'          => 'Sidebar Example',
+		'id'            => 'example',
+		'description'	=> 'An example sidebar.',  
+		'before_widget' => '<div>',
+		'after_widget'  => '</div>',
+		'before_title'  => '<h2 class="rounded">',
+		'after_title'   => '</h2>',
+	));
+}
+add_action('widgets_init', 'custom_widgets_init');
+```
+**Note:** The next code is a sidebar template in the case you want to use custom code. It should be called **sidebar-example.php**:
+```php
+<?php dynamic_sidebar('sidebar-example'); ?>
+<?php wp_reset_postdata(); ?>
+
+... Custom Stuff ...
+```
+
 Basic code to share posts on social networks.
 ```html
 <!-- Facebook Share -->
