@@ -3,7 +3,7 @@ Simple query to get data from a post or page. You can append more arguments inli
 ```php
 <?php 
     $my_query = new WP_Query('post_type=custom_post_type_slug&showposts=4');
-    while ($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
+    while($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
 ?>
 
 ... Custom Stuff ...
@@ -19,7 +19,7 @@ If you want to add a place to show when there's no content _(posts)_ you need ad
 <?php 
     $my_query = new WP_Query('post_type=custom_post_type_slug&showposts=4');
     if($my_query->have_posts()):
-    while ($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
+    while($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
 ?>
 
 ... Custom Stuff ...
@@ -43,7 +43,7 @@ Query to get data from a post or page. You can add more arguments in **$my_query
     $my_query_args = array('post_type' => 'custom_post_type_slug',
 			   'showposts' => 4);
     $my_query = new WP_Query($my_query_args);
-    while ($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
+    while($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
 ?>
 
 ... Custom Stuff ...
@@ -62,7 +62,7 @@ Same query as above but enables pagination feature.
     $my_query_args = array('paged' 	=> $my_query_page,
 			   'post_type'	=> 'custom_post_type_slug');
     $my_query = new WP_Query($my_query_args);
-    while ($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
+    while($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
 ?>
 
 ... Custom Stuff ...
@@ -109,6 +109,16 @@ function custom_posts_per_page($query)
     }
 }
 add_filter('pre_get_posts', 'custom_posts_per_page');
+```
+
+# Single content
+Code to get content from single posts or pages.
+```php
+<?php if(have_posts()) : while (have_posts()) : the_post(); ?>
+
+... Custom Stuff ...
+
+<?php endwhile; else: endif; ?>
 ```
 
 # Content Stuff
