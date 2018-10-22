@@ -7,7 +7,7 @@ Before using this project, you need edit 3 main files:
 
 - **wp-config.php**
 
-  Go to **MySQL settings** and change the `$database` data _(name, user, password and host)_ with your own for _localhost_, _custom domain_, or _production_. Next go to **Authentication Unique Keys and Salts** and generate your own keys in https://api.wordpress.org/secret-key/1.1/salt and replace the existing ones below.
+  Go to **MySQL settings** and change the `$database` data _(name, user, password and host)_ with your own for _localhost_, _custom domain_, or _production_. Next go to **Authentication Unique Keys and Salts** and generate your own keys in https://api.wordpress.org/secret-key/1.1/salt and replace the _"put your unique phrase here"_.
 
 - **.htaccess**
 
