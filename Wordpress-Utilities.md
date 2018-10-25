@@ -296,10 +296,14 @@ Basic code to get all taxonomy list.
 
 	if($my_taxonomy_list):
 		foreach($my_taxonomy_list as $my_taxonomy): 
+		$tax_slug = $my_taxonomy->slug;
+		$tax_name = $my_taxonomy->name;
+		$tax_desc = $my_taxonomy->description;
+		$tax_field = get_field('custom_field_slug', $my_taxonomy);
 ?>
 		<!-- Item -->
-		<a href="<?php echo get_bloginfo('url'); ?>/custom-page/<?php echo $my_taxonomy->slug; ?>">
-			<?php echo $my_taxonomy->name; ?>
+		<a href="<?php echo get_bloginfo('url'); ?>/custom-page/<?php echo $tax_slug; ?>">
+			<?php echo $tax_name; ?>
 		</a>
 		<!-- Item -->
 <?php 
