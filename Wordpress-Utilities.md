@@ -2,14 +2,14 @@
 Simple query to get data from a post or page. You can append more arguments inline using **&** symbol like **&variable=value**.
 ```php
 <?php 
-    $my_query = new WP_Query('post_type=custom_post_type_slug&showposts=4');
-    while($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
+$my_query = new WP_Query('post_type=custom_post_type_slug&showposts=4');
+while($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
 ?>
 
 ... Custom Stuff ...
 
 <?php 
-    endwhile; 
+endwhile; 
 ?>
 ```
 
@@ -17,8 +17,8 @@ Simple query to get data from a post or page. You can append more arguments inli
 If you want to add a place to show when there's no content _(posts)_ you need add the **_have_posts()_** conditional between the **_while_**. For example:
 ```php
 <?php 
-    $my_query = new WP_Query('post_type=custom_post_type_slug&showposts=4');
-    if($my_query->have_posts()):
+$my_query = new WP_Query('post_type=custom_post_type_slug&showposts=4');
+if($my_query->have_posts()):
     while($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
 ?>
 
@@ -26,13 +26,13 @@ If you want to add a place to show when there's no content _(posts)_ you need ad
 
 <?php 
     endwhile;
-    else:
+else:
 ?>
 
 ... Empty Posts Stuff ...
 
 <?php 
-    endif;
+endif;
 ?>
 ```
 
@@ -40,16 +40,16 @@ If you want to add a place to show when there's no content _(posts)_ you need ad
 Query to get data from a post or page. You can add more arguments in **$my_query_args** array.
 ```php
 <?php 
-    $my_query_args = array('post_type' => 'custom_post_type_slug',
-			   'showposts' => 4);
-    $my_query = new WP_Query($my_query_args);
-    while($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
+$my_query_args = array( 'post_type'	=> 'custom_post_type_slug',
+			'showposts'	=> 4);
+$my_query = new WP_Query($my_query_args);
+while($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
 ?>
 
 ... Custom Stuff ...
 
 <?php 
-    endwhile; 
+endwhile; 
 ?>
 ```
 
@@ -57,18 +57,18 @@ Query to get data from a post or page. You can add more arguments in **$my_query
 Same query as above but enables pagination feature.
 ```php
 <?php 
-    global $paged;
-    $my_query_page = $paged ? $paged : 1;
-    $my_query_args = array('paged' 	=> $my_query_page,
-			   'post_type'	=> 'custom_post_type_slug');
-    $my_query = new WP_Query($my_query_args);
-    while($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
+global $paged;
+$my_query_page = $paged ? $paged : 1;
+$my_query_args = array( 'paged' 	=> $my_query_page,
+			'post_type'	=> 'custom_post_type_slug' );
+$my_query = new WP_Query($my_query_args);
+while($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
 ?>
 
 ... Custom Stuff ...
 
 <?php 
-    endwhile; 
+endwhile; 
 ?>
 
 <?php
@@ -281,40 +281,40 @@ Basic code to share posts on social networks.
 Basic code to get all taxonomy list.
 ```php
 <?php
-	$my_taxonomy_query = array(
-				   'taxonomy'		=> 'custom_taxonomy_slug',
-				   'order'		=> 'ASC',
-				   'orderby'		=> 'title',
-				   'show_count'		=> $show_count,
-				   'pad_counts'		=> $pad_counts,
-				   'hierarchical'	=> $hierarchical,
-				   'title_li'		=> $title,
-				   'hide_empty'		=> $empty
-				   );
+$my_taxonomy_query = array(
+						   'taxonomy'		=> 'custom_taxonomy_slug',
+						   'order'			=> 'ASC',
+						   'orderby'		=> 'title',
+						   'show_count'		=> $show_count,
+						   'pad_counts'		=> $pad_counts,
+						   'hierarchical'	=> $hierarchical,
+						   'title_li'		=> $title,
+						   'hide_empty'		=> $empty
+						   );
 
-	$my_taxonomy_list = get_categories($my_taxonomy_query); 
+$my_taxonomy_list = get_categories($my_taxonomy_query); 
 
-	if($my_taxonomy_list):
-		foreach($my_taxonomy_list as $my_taxonomy): 
-		$tax_slug = $my_taxonomy->slug;
-		$tax_name = $my_taxonomy->name;
-		$tax_desc = $my_taxonomy->description;
-		$tax_field = get_field('custom_field_slug', $my_taxonomy);
+if($my_taxonomy_list):
+	foreach($my_taxonomy_list as $my_taxonomy): 
+	$tax_slug = $my_taxonomy->slug;
+	$tax_name = $my_taxonomy->name;
+	$tax_desc = $my_taxonomy->description;
+	$tax_field = get_field('custom_field_slug', $my_taxonomy);
 ?>
-		<!-- Item -->
-		<a href="<?php echo get_bloginfo('url'); ?>/custom-page/<?php echo $tax_slug; ?>">
-			<?php echo $tax_name; ?>
-		</a>
-		<!-- Item -->
+	<!-- Item -->
+	<a href="<?php echo get_bloginfo('url'); ?>/custom-page/<?php echo $tax_slug; ?>">
+		<?php echo $tax_name; ?>
+	</a>
+	<!-- Item -->
 <?php 
-		endforeach;
-	else:
+	endforeach;
+else:
 ?>
 
 ... Empty Taxonomy Stuff ...
 
 <?php 
-	endif;
+endif;
 ?>
 ```
 
@@ -335,37 +335,37 @@ add_action('init', 'register_custom_menus');
 Next you should create the menu in **Wordpress -> Apperance -> Menus**, create a menu name like _Main Menu_ and add their pages. After call it in your template like this:
 ```php
 <?php
-	//Menu parameters
-	$mainMenuParams = array(
-				'theme_location'	=> 'header-menu',
-				'menu'            	=> 'menu-slug',
-				'menu_class'      	=> 'menu',
-				'menu_id'         	=> false,
-				'container'       	=> 'div',
-				'container_class' 	=> 'custom-header-menu',
-				'container_id'    	=> false,
-				'echo'            	=> false,
-				'fallback_cb'     	=> 'wp_page_menu',
-				'before'          	=> false,
-				'after'           	=> false,
-				'link_before'     	=> false,
-				'link_after'      	=> false,
-				'items_wrap'      	=> '%3$s',
-				'depth'           	=> 0,
-				'walker'          	=> false,
-				);
-	
-	//Menu function
-	$mainMenuGet = wp_nav_menu($mainMenuParams);
+//Menu parameters
+$mainMenuParams = array(
+			'theme_location'	=> 'header-menu',
+			'menu'            	=> 'menu-slug',
+			'menu_class'      	=> 'menu',
+			'menu_id'         	=> false,
+			'container'       	=> 'div',
+			'container_class' 	=> 'custom-header-menu',
+			'container_id'    	=> false,
+			'echo'            	=> false,
+			'fallback_cb'     	=> 'wp_page_menu',
+			'before'          	=> false,
+			'after'           	=> false,
+			'link_before'     	=> false,
+			'link_after'      	=> false,
+			'items_wrap'      	=> '%3$s',
+			'depth'           	=> 0,
+			'walker'          	=> false,
+			);
 
-	//Menu ul and li replaced by div tags (optional)
-	$mainMenuGet = preg_replace('/<ul|<li/', '<div', $mainMenuGet);
-	$mainMenuGet = preg_replace('/<\/ul|<\/li/', '</div', $mainMenuGet);
+//Menu function
+$mainMenuGet = wp_nav_menu($mainMenuParams);
 
-	//Menu remove spaces between tags (optional)
-	$mainMenuGet = preg_replace('/(\>)\s*(\<)/m', '$1$2', $mainMenuGet);
-	
-	//Show menu
-	echo $mainMenuGet;
+//Menu ul and li replaced by div tags (optional)
+$mainMenuGet = preg_replace('/<ul|<li/', '<div', $mainMenuGet);
+$mainMenuGet = preg_replace('/<\/ul|<\/li/', '</div', $mainMenuGet);
+
+//Menu remove spaces between tags (optional)
+$mainMenuGet = preg_replace('/(\>)\s*(\<)/m', '$1$2', $mainMenuGet);
+
+//Show menu
+echo $mainMenuGet;
 ?>
 ```
