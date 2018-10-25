@@ -282,15 +282,15 @@ Basic code to get all taxonomy list.
 ```php
 <?php
 $my_taxonomy_query = array(
-						   'taxonomy'		=> 'custom_taxonomy_slug',
-						   'order'			=> 'ASC',
-						   'orderby'		=> 'title',
-						   'show_count'		=> $show_count,
-						   'pad_counts'		=> $pad_counts,
-						   'hierarchical'	=> $hierarchical,
-						   'title_li'		=> $title,
-						   'hide_empty'		=> $empty
-						   );
+			'taxonomy'	=> 'custom_taxonomy_slug',
+			'order'		=> 'ASC',
+			'orderby'	=> 'title',
+			'show_count'	=> $show_count,
+			'pad_counts'	=> $pad_counts,
+			'hierarchical'	=> $hierarchical,
+			'title_li'	=> $title,
+			'hide_empty'	=> $empty
+			);
 
 $my_taxonomy_list = get_categories($my_taxonomy_query); 
 
