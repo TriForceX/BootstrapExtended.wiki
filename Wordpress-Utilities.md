@@ -277,7 +277,7 @@ Basic code to share posts on social networks.
 </a>
 ```
 
-# Custom taxonomy query
+# Custom taxonomy query + empty taxonomies
 Basic code to get all taxonomy list.
 ```php
 <?php
