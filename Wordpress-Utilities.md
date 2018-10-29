@@ -152,6 +152,10 @@ The code snippets below are to use inside query posts or pages.
 ```php
 <?php echo apply_filters('the_content', get_post_field('custom_field_slug', $post->ID)); ?>
 ```
+* **Post custom field + Excerpt filter**
+```php
+<?php echo apply_filters('get_the_excerpt', get_post_field('custom_field_slug', $post->ID)); ?>
+```
 * **Use shortcode**
 ```php
 <?php echo do_shortcode('[plugin_slug]'); ?>
