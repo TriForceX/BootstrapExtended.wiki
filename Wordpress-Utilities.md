@@ -59,7 +59,7 @@ Same query as above but enables pagination feature.
 <?php 
 global $paged;
 $my_query_page = $paged ? $paged : 1;
-$my_query_args = array('paged' 	=> $my_query_page,
+$my_query_args = array('paged' 		=> $my_query_page,
 			'post_type'	=> 'custom_post_type_slug' );
 $my_query = new WP_Query($my_query_args);
 while($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
@@ -256,7 +256,7 @@ add_action('widgets_init', 'custom_widgets_init');
 **Note 1:** The next code is a sidebar template in the case you want to use custom code. It should be called **sidebar-example.php**:
 ```php
 <?php dynamic_sidebar('sidebar-example'); ?>
-<?php wp_reset_postdata(); //Use this in case of WP QUery usage ?>
+<?php wp_reset_postdata(); //Use this in case of WP Query usage ?>
 
 ... Custom Stuff ...
 ```
