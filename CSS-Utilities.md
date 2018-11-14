@@ -16,8 +16,8 @@ CSS to apply the jQuery JSpaginator
 .JSpaginator .JSpageItems .JSpageGroup{
 	display: inline;
 }
-.JSpaginator .JSpageItems .JSpageGroup.JSpageGroupNext:before,
-.JSpaginator .JSpageItems .JSpageGroup.JSpageGroupPrev:before{
+.JSpaginator .JSpageItems .JSpageGroup.JSpageGroupPrev:after,
+.JSpaginator .JSpageItems .JSpageGroup.JSpageGroupNext:before{
 	content: '•••';
 	vertical-align: bottom;
 }
