@@ -622,7 +622,21 @@ function custom_widgets_init()
 add_action('widgets_init', 'custom_widgets_init');
 ```
 
-* **Custom widget class**
+* **Custom widget class basic for ACF plugin**
+* **Info: https://codex.wordpress.org/Widgets_API**
+```php
+class CustomWidget extends WP_Widget {
+	function __construct() {
+		parent::__construct(
+			'custom_widget', // Base ID
+			__('CustomWidget', 'text_domain'), // Name
+			array( 'description' => __( 'Some CustomWidget', 'text_domain' ), ) 
+		);
+	}
+}
+```
+
+* **Custom widget class + custom fields**
 * **Info: https://codex.wordpress.org/Widgets_API**
 ```php
 // Custom widget class
