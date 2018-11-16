@@ -622,21 +622,50 @@ function custom_widgets_init()
 add_action('widgets_init', 'custom_widgets_init');
 ```
 
-* **Custom widget class basic for ACF plugin**
+* **Custom widget class + Custom fields (ACF Plugin)**
 * **Info: https://codex.wordpress.org/Widgets_API**
 ```php
-class CustomWidget extends WP_Widget {
-	function __construct() {
-		parent::__construct(
-			'custom_widget', // Base ID
-			__('CustomWidget', 'text_domain'), // Name
-			array( 'description' => __( 'Some CustomWidget', 'text_domain' ), ) 
+class custom_widget_1 extends WP_Widget 
+{
+	public function __construct()
+	{
+		$widget_ops = array( 
+			'classname' 	=> 'my_custom_widget',
+			'description' 	=> 'A custom widget example.',
 		);
+		parent::__construct( 'my_custom_widget', 'My Custom Widget', $widget_ops );
 	}
+
+	public function widget($args, $instance)
+	{
+		// outputs the content of the widget
+		if (!isset($args['widget_id']))
+		{
+			$args['widget_id'] = $this->id;
+		}
+
+		// widget ID with prefix for use in ACF API functions
+		$widget_id = 'widget_' . $args['widget_id'];
+
+		// Widget before
+		echo $args['before_widget'];
+		
+		// Parse custom field data
+		$custom_field = get_sub_field('custom_field_slug', $widget_id);
+		
+		echo $custom_field;
+		
+		// Widget after
+		echo $args['after_widget'];
+	}
+
+	public function form($instance) { }
+
+	public function update($new_instance, $old_instance) { }
 }
 ```
 
-* **Custom widget class + custom fields**
+* **Custom widget class + Custom fields (Standalone)**
 * **Info: https://codex.wordpress.org/Widgets_API**
 ```php
 // Custom widget class
