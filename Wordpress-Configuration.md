@@ -14,7 +14,7 @@ Before using this project, you need edit 3 main files:
   Go to **Rewrite for localhost and production enviroments** and edit the folder route with your own in the _Localhost_ section `RewriteRule . /websitebase/wordpress/index.php [L]`. If in in _Production_ you will have the website in the root folder keep it as `RewriteRule . /index.php [L]`.
 
 # Login & connect
-To log in on Wordpress you can access through the normal login url, for example: http://localhost/websitebase/wordpress/admin using the next credentials:
+To log in on Wordpress you can access through the normal login url, for example: http://localhost/websitebase/wordpress/wp-admin using the next credentials:
 <table>
 <tbody>
 <tr>
