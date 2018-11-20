@@ -1,7 +1,7 @@
 # Main configure
 Before using this project, you need edit 3 main files:
 
-- **wp-bd/websitebase.sql**
+- **wp-database/websitebase.sql**
 
   Do a "Search & Replace" and change all `admin@gznetwork.com` with your own, for the administration account e-mail. Next change all `support@gznetwork.com` with another e-mail for the website e-mail. Note: Is recommended to create this database in `utf8mb4_unicode_ci`.
 
