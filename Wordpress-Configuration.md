@@ -30,7 +30,7 @@ The base plugins installed are:
 * User Role Editor
 
 # Install
-Simply load the website on **Localhost** and **Production**, and follow the installation steps. You will be notified about the data required to setup WordPress. If you install on **Localhost** enviroment, you can leave the **Production** not filled and viceversa.
+Simply load the website folder _(wordpress)_ on **Localhost** and **Production**, and follow the installation steps. You will be notified about the data required to setup WordPress. If you install on **Localhost** enviroment, you can leave the **Production** not filled and viceversa.
 
 The setup will require the next data:
 * Database name (local server)
