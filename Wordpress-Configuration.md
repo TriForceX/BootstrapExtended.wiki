@@ -8,6 +8,10 @@ This WordPress setup has been modified to work on **Localhost** and **Production
 The default theme installed is:
 * WebsiteBase
 
+English & Spanish are pre-installed including theme translations:
+* wp-content/languages/themes/websitebase-es_ES.mo
+* wp-content/languages/themes/websitebase-es_ES.mo
+
 The base plugins installed are:
 * Admin Menu Editor
 * Advanced Custom Fields
