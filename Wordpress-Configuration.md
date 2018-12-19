@@ -1,15 +1,30 @@
-# Main configure
-Before using this project, you need edit 3 main files:
+# Main setup
+This WordPress setup has been modified to work on **Localhost** and **Production** enviroments, so this package includes modified versions of:
 
-- **wp-database/websitebase.sql**
+- wp-config-sample.php
+- wp-admin/setup-config.php
+- .htaccess-sample _(new)_
 
-  Do a "Search & Replace" and change all `admin@gznetwork.com` with your own, for the administration account e-mail. Next change all `support@gznetwork.com` with another e-mail for the website e-mail. Note: Is recommended to create this database in `utf8mb4_unicode_ci`.
+The default theme installed is:
+- WebsiteBase
 
-- **wp-config.php**
-
-  Go to **MySQL settings** and change the `$database` data _(name, user, password and host)_ with your own for _localhost_, _custom domain_, or _production_. Next go to **Authentication Unique Keys and Salts** and generate your own keys in https://api.wordpress.org/secret-key/1.1/salt and replace the _"put your unique phrase here"_.
-
-- **.htaccess**
+And added:
+- Admin Panel CSS & JS injections
+- Admin Menu Editor (Plugin)
+- Advanced Custom Fields (Plugin)
+- Classic Editor (Plugin)
+- Custom Post Type UI (Plugin)
+- Enhaced Context Help (Plugin)
+- Gutenberg Editor (Plugin)
+- Loco Translate (Plugin)
+- Login reCaptcha (Plugin)
+- Mail SMTP (Plugin)
+- Migrate DB (Plugin)
+- Resize Image After Upload (Plugin)
+- Simple Custom Post Order (Plugin)
+- Simple History (Plugin)
+- TinyMCE (Plugin)
+- User Role Editor (Plugin)
 
   Go to **Rewrite for localhost and production enviroments** and edit the folder route with your own in the _Localhost_ section `RewriteRule . /websitebase/wordpress/index.php [L]`. If in in _Production_ you will have the website in the root folder keep it as `RewriteRule . /index.php [L]`.
 
