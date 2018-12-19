@@ -3,7 +3,7 @@ This WordPress setup has been modified to work on **Localhost** and **Production
 
 * wp-config-sample.php
 * wp-admin/setup-config.php
-* htaccess-sample _(new)_
+* .htaccess-sample _(In some system this files appears as hidden, disable that option before copy)_
 
 The default theme installed is:
 * WebsiteBase
