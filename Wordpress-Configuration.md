@@ -1,44 +1,45 @@
-# Main setup
+# Overview
 This WordPress setup has been modified to work on **Localhost** and **Production** enviroments, so this package includes modified versions of:
 
-- wp-config-sample.php
-- wp-admin/setup-config.php
-- .htaccess-sample _(new)_
+* wp-config-sample.php
+* wp-admin/setup-config.php
+* .htaccess-sample _(new)_
 
 The default theme installed is:
-- WebsiteBase
+* WebsiteBase
 
-And added:
-- Admin Panel CSS & JS injections
-- Admin Menu Editor (Plugin)
-- Advanced Custom Fields (Plugin)
-- Classic Editor (Plugin)
-- Custom Post Type UI (Plugin)
-- Enhaced Context Help (Plugin)
-- Gutenberg Editor (Plugin)
-- Loco Translate (Plugin)
-- Login reCaptcha (Plugin)
-- Mail SMTP (Plugin)
-- Migrate DB (Plugin)
-- Resize Image After Upload (Plugin)
-- Simple Custom Post Order (Plugin)
-- Simple History (Plugin)
-- TinyMCE (Plugin)
-- User Role Editor (Plugin)
+The base plugins installed are:
+* Admin Menu Editor
+* Advanced Custom Fields
+* Classic Editor
+* Custom Post Type UI
+* Enhaced Context Help
+* Gutenberg Editor
+* Loco Translate
+* Login reCaptcha
+* Mail SMTP
+* Migrate DB
+* Resize Image After Upload
+* Simple Custom Post Order
+* Simple History
+* TinyMCE
+* User Role Editor
 
-  Go to **Rewrite for localhost and production enviroments** and edit the folder route with your own in the _Localhost_ section `RewriteRule . /websitebase/wordpress/index.php [L]`. If in in _Production_ you will have the website in the root folder keep it as `RewriteRule . /index.php [L]`.
+# Install
+Simply load the website on **Localhost** and **Production**, and follow the installation steps. You will be notified about the data required to setup WordPress. If you install on **Localhost** enviroment, you can leave the **Production** not filled and viceversa.
 
-# Login & connect
-To log in on Wordpress you can access through the normal login url, for example: http://localhost/websitebase/wordpress/wp-admin using the next credentials:
-<table>
-<tbody>
-<tr>
-<th>User</th>
-<th>Password</th>
-</tr>
-<tr>
-<td>admin</td>
-<td>websitebase</td>
-</tr>
-</tbody>
-</table>
+The setup will require the next data:
+* Database name (local server)
+* Database username (local server)
+* Database password (local server)
+* Database host (local server)
+* Main directory (local server)
+* Database name (production server)
+* Database username (production server)
+* Database password (production server)
+* Database host (production server)
+* Main directory (production server)
+* Table prefix (if you want to run more than one WordPress in a single database)
+* Cron jobs (disable scheduled tasks in order to automate things like posts, updates and others)
+* Force https (forces https protocol on production domain)
+* Force www (forces www on production domain)
