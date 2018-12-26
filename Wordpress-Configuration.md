@@ -1,8 +1,8 @@
 # Overview
 This WordPress setup has been modified to work on **Localhost** and **Production** enviroments, so this package includes modified versions of:
 
-* wp-config-sample.php
 * wp-admin/setup-config.php
+* wp-config-sample.php
 
 Additionally an **htaccess** template was created to generate the real one. _(Some systems may hide this file, disable that before copy)_
 * .htaccess-sample
