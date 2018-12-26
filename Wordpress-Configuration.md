@@ -4,7 +4,7 @@ This WordPress setup has been modified to work on **Localhost** and **Production
 * wp-config-sample.php
 * wp-admin/setup-config.php
 
-Additionally an **htaccess** template was created to generate the real one. _(Some systems hide this file, disable that before copy)_
+Additionally an **htaccess** template was created to generate the real one. _(Some systems may hide this file, disable that before copy)_
 * .htaccess-sample
 
 The default theme installed is:
