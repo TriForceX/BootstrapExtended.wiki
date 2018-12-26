@@ -3,7 +3,9 @@ This WordPress setup has been modified to work on **Localhost** and **Production
 
 * wp-config-sample.php
 * wp-admin/setup-config.php
-* .htaccess-sample _(Some systems hide this file, disable that before copy)_
+
+Additionally an **htaccess** template was created to generate the real one. _(Some systems hide this file, disable that before copy)_
+* .htaccess-sample
 
 The default theme installed is:
 * WebsiteBase
@@ -47,3 +49,5 @@ The setup will require the next data:
 * Cron jobs (disable scheduled tasks in order to automate things like posts, updates and others)
 * Force https (forces https protocol on production domain)
 * Force www (forces www on production domain)
+
+_**Note:** Is recommended to create the database in `utf8mb4_unicode_ci` collation._
