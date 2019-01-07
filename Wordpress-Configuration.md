@@ -16,6 +16,7 @@ English & Spanish are pre-installed including theme translations:
 * wp-content/languages/themes/websitebase-es_ES.mo
 
 The base plugins installed are:
+* Akismet Anti-Spam
 * Admin Menu Editor
 * Advanced Custom Fields
 * Classic Editor
