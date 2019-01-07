@@ -1,6 +1,7 @@
 # Overview
 This WordPress setup has been modified to work on **Localhost** and **Production** enviroments, so this package includes modified versions of:
 
+* wp-admin/install.php
 * wp-admin/setup-config.php
 * wp-config-sample.php
 
