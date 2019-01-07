@@ -47,7 +47,7 @@ The setup will require the next data:
 * Database host (production server)
 * Main directory (production server)
 * Table prefix (if you want to run more than one WordPress in a single database)
-* Cron jobs (disable scheduled tasks in order to automate things like posts, updates and others)
+* Cron jobs (disable scheduled tasks in order to automate things like posts, updates, etc...)
 * Force https (forces https protocol on production domain)
 * Force www (forces www on production domain)
 
