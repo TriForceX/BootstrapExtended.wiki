@@ -2,18 +2,18 @@
 CSS to apply the jQuery JSpaginator
 ```css
 /* JS Paginator */
-.JSpaginator{
+.JSpaginator {
 	width: 100%;
 	height: 50px;
 	float: left;
 	display: table;
 }
-.JSpaginator .JSpageItems{
+.JSpaginator .JSpageItems {
 	display: table-cell;
 	vertical-align: middle;
 	text-align: center;
 }
-.JSpaginator .JSpageItems .JSpageGroup{
+.JSpaginator .JSpageItems .JSpageGroup {
 	display: inline;
 }
 .JSpaginator .JSpageItems .JSpageGroup.JSpageGroupPrev:after,
@@ -23,7 +23,7 @@ CSS to apply the jQuery JSpaginator
 }
 .JSpaginator .JSpageItems a,
 .JSpaginator .JSpageItems a:hover,
-.JSpaginator .JSpageItems a:visited{
+.JSpaginator .JSpageItems a:visited {
 	display: none;
 	color: gray;
 	font-size: 24px;
@@ -34,19 +34,20 @@ CSS to apply the jQuery JSpaginator
 }
 .JSpaginator .JSpageItems .JSpageGroup.JSpageActive a,
 .JSpaginator .JSpageItems .JSpageGroup.JSpageActive a:hover,
-.JSpaginator .JSpageItems .JSpageGroup.JSpageActive a:visited{
+.JSpaginator .JSpageItems .JSpageGroup.JSpageActive a:visited,
+.JSpaginator .JSpageItems .JSpageGroup.JSpageActive a:active {
 	display: inline-block;
 }
 .JSpaginator .JSpageItems a.JSpagePrev,
-.JSpaginator .JSpageItems a.JSpageNext{
+.JSpaginator .JSpageItems a.JSpageNext {
 	display: inline-block;
 }
 .JSpaginator .JSpageItems a:hover,
-.JSpaginator .JSpageItems a.JSpageActive{
+.JSpaginator .JSpageItems a.JSpageActive {
 	color: red;
 	font-family: 'OpenSans-Semibold';
 }
-.JSpaginator .JSpageItems a .glyphicon{
+.JSpaginator .JSpageItems a .glyphicon {
 	font-size: 15px;
 	vertical-align: middle;
 	margin-top: -7px;
@@ -56,7 +57,8 @@ CSS to apply the jQuery JSpaginator
 	.JSpaginator .JSpageItems a,
 	.JSpaginator .JSpageItems a:hover,
 	.JSpaginator .JSpageItems a:visited,
-	.JSpaginator .JSpageItems span{
+	.JSpaginator .JSpageItems a:active,
+	.JSpaginator .JSpageItems span {
 		font-size: 20px;
 	}
 }
@@ -68,24 +70,24 @@ Basic CSS to edit datepicker style
 
 ```css
 /* UI Date Picker Custom */
-.ui-datepicker .ui-datepicker-header{
+.ui-datepicker .ui-datepicker-header {
 	background: red;
 	border-color: red;
 	color: white;
 }
-.ui-datepicker .ui-datepicker-prev span{
+.ui-datepicker .ui-datepicker-prev span {
 	background: url("$global-url/resources/jquery-ui/css/images/ui-icons_ffffff_256x240.png");
 	background-position: -80px -192px;
 }
-.ui-datepicker .ui-datepicker-next span{
+.ui-datepicker .ui-datepicker-next span {
 	background: url("$global-url/resources/jquery-ui/css/images/ui-icons_ffffff_256x240.png");
 	background-position: -48px -192px;
 }
-.ui-datepicker .ui-datepicker-prev-hover span{
+.ui-datepicker .ui-datepicker-prev-hover span {
 	background: url("$global-url/resources/jquery-ui/css/images/ui-icons_ffffff_256x240.png");
 	background-position: -80px -192px;
 }
-.ui-datepicker .ui-datepicker-next-hover span{
+.ui-datepicker .ui-datepicker-next-hover span {
 	background: url("$global-url/resources/jquery-ui/css/images/ui-icons_ffffff_256x240.png");
 	background-position: -48px -192px;
 }
@@ -111,10 +113,10 @@ a.ui-button:active,
     background: red;
     color: white;
 }
-.ui-datepicker .ui-datepicker-prev-hover.ui-state-hover{
+.ui-datepicker .ui-datepicker-prev-hover.ui-state-hover {
 	border: none;
 }
-.ui-datepicker .ui-datepicker-next-hover.ui-state-hover{
+.ui-datepicker .ui-datepicker-next-hover.ui-state-hover {
 	border: none;
 }
 .ui-datepicker-title select,
