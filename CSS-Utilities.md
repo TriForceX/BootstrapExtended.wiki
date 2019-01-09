@@ -52,7 +52,7 @@ CSS to apply the jQuery JSpaginator
 	vertical-align: middle;
 	margin-top: -7px;
 }
-@media (max-width: $screen-phone) 
+@media (max-width: $screen-xs-up) 
 {
 	.JSpaginator .JSpageItems a,
 	.JSpaginator .JSpageItems a:hover,
