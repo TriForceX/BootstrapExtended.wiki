@@ -376,8 +376,8 @@ echo $mainMenuGet;
 # Function Snippets
 The code snippets below are to use inside **functions.php**
 
-* **Enable post support**
-* **Info: https://developer.wordpress.org/reference/functions/add_theme_support**
+### Enable post support
+Info: https://developer.wordpress.org/reference/functions/add_theme_support
 ```php
 // Enable post support
 add_theme_support('post-formats');
@@ -391,8 +391,8 @@ add_theme_support('title-tag');
 add_theme_support('starter-content');
 ```
 
-* **Enable post type support**
-* **Info: https://developer.wordpress.org/reference/functions/add_theme_support**
+### Enable post type support
+Info: https://developer.wordpress.org/reference/functions/add_theme_support
 ```php
 // Enable post type support
 add_post_type_support('page', 'title');
@@ -408,8 +408,8 @@ add_post_type_support('page', 'page-attributes');
 add_post_type_support('page', 'post-formats');
 ```
 
-* **Remove items from adminbar**
-* **Info: https://codex.wordpress.org/Function_Reference/remove_node**
+### Remove items from adminbar
+Info: https://codex.wordpress.org/Function_Reference/remove_node
 ```php
 // Remove items from adminbar
 function remove_from_adminbar($wp_admin_bar) 
@@ -425,8 +425,8 @@ function remove_from_adminbar($wp_admin_bar)
 add_action('admin_bar_menu', 'remove_from_adminbar', 999);
 ```
 
-* **Remove dashboard widgets**
-* **Info: https://codex.wordpress.org/Function_Reference/remove_meta_box**
+### Remove dashboard widgets
+Info: https://codex.wordpress.org/Function_Reference/remove_meta_box
 ```php
 // Remove dashboard widgets
 function remove_dashboard_widgets() 
@@ -458,8 +458,8 @@ function remove_dashboard_widgets()
 add_action('wp_dashboard_setup', 'remove_dashboard_widgets');
 ```
 
-* **Posts data based on content type**
-* **Info: Set post type properties before load, useful to enable paged post type**
+### Posts data based on content type
+Info: Set post type properties before load, useful to enable paged post type
 ```php
 // Posts data based on content type
 function custom_posts_per_page($query)
@@ -480,8 +480,8 @@ function custom_posts_per_page($query)
 add_filter('pre_get_posts', 'custom_posts_per_page');
 ```
 
-* **Custom theme mods fields**
-* **Usage: get_theme_mod2('slug');**
+### Custom theme mods fields
+Usage: get_theme_mod2('slug');
 ```php
 // Customize Theme Text Field
 $customize_theme_fields['field-text'] = array(
@@ -570,8 +570,8 @@ $customize_theme_fields['field-select'] = array(
 );
 ```
 
-* **Custom theme mods panels**
-* **Usage: Add the slug as a value of 'panel' in a $customize_theme_fields**
+### Custom theme mods panels
+Usage: Add the slug as a value of 'panel' in a $customize_theme_fields
 ```php
 // Customize Theme Panel
 $customize_theme_panels['custom-panel-1'] = array(
@@ -583,8 +583,8 @@ $customize_theme_panels['custom-panel-1'] = array(
 );
 ```
 
-* **Register custom menus**
-* **Info: https://codex.wordpress.org/Function_Reference/register_nav_menus**
+### Register custom menus
+Info: https://codex.wordpress.org/Function_Reference/register_nav_menus
 ```php
 // Register custom menus
 function register_custom_menus()
@@ -599,8 +599,8 @@ function register_custom_menus()
 add_action('init', 'register_custom_menus');
 ```
 
-* **Register sidebars and widgets**
-* **Info: https://codex.wordpress.org/Function_Reference/register_sidebar**
+### Register sidebars and widgets
+Info: https://codex.wordpress.org/Function_Reference/register_sidebar
 ```php
 // Register sidebars and widgets
 function custom_widgets_init()
@@ -622,8 +622,8 @@ function custom_widgets_init()
 add_action('widgets_init', 'custom_widgets_init');
 ```
 
-* **Custom widget class + Custom fields (ACF Plugin)**
-* **Info: https://codex.wordpress.org/Widgets_API**
+### Custom widget class + Custom fields (ACF Plugin)
+Info: https://codex.wordpress.org/Widgets_API
 ```php
 class custom_widget_1 extends WP_Widget 
 {
@@ -665,8 +665,8 @@ class custom_widget_1 extends WP_Widget
 }
 ```
 
-* **Custom widget class + Custom fields (Standalone)**
-* **Info: https://codex.wordpress.org/Widgets_API**
+### Custom widget class + Custom fields (Standalone)
+Info: https://codex.wordpress.org/Widgets_API
 ```php
 // Custom widget class
 class custom_widget_1 extends WP_Widget
@@ -754,8 +754,8 @@ class custom_widget_1 extends WP_Widget
 }
 ```
 
-* **Edit custom role capabilities**
-* **Info: https://codex.wordpress.org/Function_Reference/add_cap**
+### Edit custom role capabilities
+Info: https://codex.wordpress.org/Function_Reference/add_cap
 ```php
 // Edit custom role capabilities
 function custom_capability()
@@ -794,8 +794,8 @@ function custom_capability()
 add_action('admin_init', 'custom_capability');
 ```
 
-* **Hide menu items**
-* **Info: https://codex.wordpress.org/Function_Reference/remove_menu_page**
+### Hide menu items
+Info: https://codex.wordpress.org/Function_Reference/remove_menu_page
 ```php
 // Hide menu items
 function hide_menu_items() 
@@ -822,8 +822,8 @@ function hide_menu_items()
 add_action('admin_menu', 'hide_menu_items');
 ```
 
-* **Remove custom post type support**
-* **Info: https://codex.wordpress.org/Function_Reference/remove_post_type_support**
+### Remove custom post type support
+Info: https://codex.wordpress.org/Function_Reference/remove_post_type_support
 ```php
 // Remove custom post type support
 function remove_custom_post_type_support()
@@ -833,8 +833,8 @@ function remove_custom_post_type_support()
 add_action('init', 'remove_custom_post_type_support');
 ```
 
-* **Custom excerpt word limit**
-* **Info: It will affect to get_the_excerpt();**
+### Custom excerpt word limit
+Info: It will affect to get_the_excerpt();
 ```php
 // Custom excerpt word limit
 function custom_excerpt_length($length)
@@ -851,8 +851,8 @@ function custom_excerpt_length($length)
 add_filter('excerpt_length', 'custom_excerpt_length', 999);
 ```
 
-* **Custom excerpt append word**
-* **Info: It will affect to get_the_excerpt();**
+### Custom excerpt append word
+Info: It will affect to get_the_excerpt();
 ```php
 // Custom excerpt append word
 function custom_excerpt_more($more)
@@ -862,8 +862,8 @@ function custom_excerpt_more($more)
 add_filter('excerpt_more', 'custom_excerpt_more');
 ```
 
-* **Custom file size limit**
-* **Info: It will affect to all file uploads**
+### Custom file size limit
+Info: It will affect to all file uploads
 ```php
 // Custom file size limit
 function filter_site_upload_size_limit($size)
@@ -875,8 +875,8 @@ function filter_site_upload_size_limit($size)
 add_filter('upload_size_limit', 'filter_site_upload_size_limit', 20);
 ```
 
-* **Custom menu items order**
-* **Info: It affect to admin sidebar menus**
+### Custom menu items order
+Info: It affect to admin sidebar menus
 ```php
 // Custom menu items order
 function admin_menu_items_order()
@@ -896,8 +896,8 @@ function admin_menu_items_order()
 add_action('admin_menu', 'admin_menu_items_order');
 ```
 
-* **Show future posts**
-* **Info: It will affect to a post type**
+### Show future posts
+Info: It will affect to a post type
 ```php
 // Show future posts
 function show_future_posts($data) 
@@ -911,8 +911,8 @@ function show_future_posts($data)
 add_filter('wp_insert_post_data', 'show_future_posts');
 ```
 
-* **Protect meta key (custom fields)**
-* **Info: It will hide a custom field on select box in edit fields**
+### Protect meta key (custom fields)
+Info: It will hide a custom field on select box in edit fields
 ```php
 // Protect meta key (custom fields)
 function protected_meta_filter($protected, $meta_key)
@@ -928,8 +928,8 @@ function protected_meta_filter($protected, $meta_key)
 add_filter('is_protected_meta', 'protected_meta_filter', 10, 2);
 ```
 
-* **Create new attachment fields**
-* **Info: Create a custom attachment field screen**
+### Create new attachment fields
+Info: Create a custom attachment field screen
 ```php
 // Create new attachment fields
 function attachment_field_add($form_fields, $post)
@@ -945,8 +945,8 @@ function attachment_field_add($form_fields, $post)
 add_filter('attachment_fields_to_edit', 'attachment_field_add', 10, 2);
 ```
 
-* **Set new attachment fields**
-* **Info: Set a custom attachment field screen**
+### Set new attachment fields
+Info: Set a custom attachment field screen
 ```php
 // Set new attachment fields
 function attachment_field_save($post, $attachment)
@@ -960,8 +960,8 @@ function attachment_field_save($post, $attachment)
 add_filter('attachment_fields_to_save', 'attachment_field_save', 10, 2);
 ```
 
-* **Increase post meta limit**
-* **Info: Increase the custom field limit on select box (edit page screen)**
+### Increase post meta limit
+Info: Increase the custom field limit on select box (edit page screen)
 ```php
 // Increase post meta limit
 function customfield_limit_increase($limit)
@@ -972,8 +972,8 @@ function customfield_limit_increase($limit)
 add_filter('postmeta_form_limit', 'customfield_limit_increase');
 ```
 
-* **Remove custom post type**
-* **Info: https://developer.wordpress.org/reference/functions/unregister_post_type**
+### Remove custom post type
+Info: https://developer.wordpress.org/reference/functions/unregister_post_type
 ```php
 // Remove custom post type
 function delete_custom_post_type()
@@ -983,8 +983,8 @@ function delete_custom_post_type()
 add_action('init','delete_custom_post_type');
 ```
 
-* **Custom admin post filter by taxonomy**
-* **Info: Show filter for custom taxonomy on post type item list**
+### Custom admin post filter by taxonomy
+Info: Show filter for custom taxonomy on post type item list
 ```php
 // Custom admin post filter by taxonomy
 function custom_taxonomy_filter_1()
@@ -1015,8 +1015,8 @@ function custom_taxonomy_filter_1()
 add_action('restrict_manage_posts', 'custom_taxonomy_filter_1');
 ```
 
-* **Create Custom Taxonomy**
-* **Info: https://codex.wordpress.org/Function_Reference/register_taxonomy**
+### Create Custom Taxonomy
+Info: https://codex.wordpress.org/Function_Reference/register_taxonomy
 ```php
 // Create Custom Taxonomy
 function create_custom_taxonomy_1() 
@@ -1058,8 +1058,8 @@ function create_custom_taxonomy_1()
 add_action('init', 'create_custom_taxonomy_1', 0);
 ```
 
-* **Create Custom Post Type**
-* **Info: https://codex.wordpress.org/Function_Reference/register_post_type**
+### Create Custom Post Type
+Info: https://codex.wordpress.org/Function_Reference/register_post_type
 ```php
 // Create Custom Post Type
 function custom_post_type_1() 
