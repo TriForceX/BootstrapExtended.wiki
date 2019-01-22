@@ -374,7 +374,7 @@ echo $mainMenuGet;
 ?>
 ```
 # More Function Snippets
-The code snippets below are to use inside **functions.php**
+The code snippets below are to use inside **functions.php** Some of them need to be use with this **websitebase** project due to custom functions created in this theme.
 
 ### Enable post support
 Info: https://developer.wordpress.org/reference/functions/add_theme_support
