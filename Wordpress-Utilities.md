@@ -339,7 +339,7 @@ add_action('init', 'register_custom_menus');
 Next you should create the menu in **Wordpress -> Apperance -> Menus**, create a menu name like _Main Menu_ and add their pages. After call it in your template like this:
 ```php
 <?php
-//Menu parameters
+// Menu parameters
 $mainMenuParams = array(
 			'theme_location'	=> 'header-menu',
 			'menu'            	=> 'menu-slug',
@@ -359,21 +359,21 @@ $mainMenuParams = array(
 			'walker'          	=> false,
 			);
 
-//Menu function
+// Menu function
 $mainMenuGet = wp_nav_menu($mainMenuParams);
 
 //Menu ul and li replaced by div tags (optional)
 $mainMenuGet = preg_replace('/<ul|<li/', '<div', $mainMenuGet);
 $mainMenuGet = preg_replace('/<\/ul|<\/li/', '</div', $mainMenuGet);
 
-//Menu remove spaces between tags (optional)
+// Menu remove spaces between tags (optional)
 $mainMenuGet = preg_replace('/(\>)\s*(\<)/m', '$1$2', $mainMenuGet);
 
-//Show menu
+// Show menu
 echo $mainMenuGet;
 ?>
 ```
-# Function Snippets
+# More Function Snippets
 The code snippets below are to use inside **functions.php**
 
 ### Enable post support
