@@ -124,63 +124,63 @@ Code to get content from single posts or pages.
 # Content Stuff
 The code snippets below are to use inside query posts or pages.
 
-* **Post title**
+**Post title**
 ```php
 <?php echo get_the_title(); ?>
 ```
-* **Post content**
+**Post content**
 ```php
 <?php echo get_the_content(); ?>
 ```
-* **Post excerpt**
+**Post excerpt**
 ```php
 <?php echo get_the_excerpt(); ?>
 ```
-* **Date format**
+**Date format**
 ```php
 <?php echo get_the_time('d-m-Y'); ?>
 ```
-* **Post permanent link**
+**Post permanent link**
 ```php
 <?php echo get_permalink(); ?>
 ```
-* **Post custom field**
+**Post custom field**
 ```php
 <?php echo get_post_field('custom_field_slug', $post->ID); ?>
 ```
-* **Post custom field + Content filter**
+**Post custom field + Content filter**
 ```php
 <?php echo apply_filters('the_content', get_post_field('custom_field_slug', $post->ID)); ?>
 ```
-* **Post custom field + Excerpt filter**
+**Post custom field + Excerpt filter**
 ```php
 <?php echo apply_filters('get_the_excerpt', get_post_field('custom_field_slug', $post->ID)); ?>
 ```
-* **Use shortcode**
+**Use shortcode**
 ```php
 <?php echo do_shortcode('[plugin_slug]'); ?>
 ```
-* **Get the id by name**
+**Get the id by name**
 ```php
 <?php echo get_id_by_name('slug'); ?>
 ```
-* **Get post_type data (label, name, description, etc...)**
+**Get post_type data (label, name, description, etc...)**
 ```php
 <?php echo get_post_type_data('type', 'name'); ?>
 ```
-* **Get taxonomy data (term_id, name, slug, etc...)**
+**Get taxonomy data (term_id, name, slug, etc...)**
 ```php
 <?php echo get_taxonomy_data('type', 'taxonomy', 'id'); ?>
 ```
-* **Featured image (thumbnail, medium, large, full)**
+**Featured image (thumbnail, medium, large, full)**
 ```php
 <?php echo featuredImg($post->ID, 'size'); ?>
 ```
-* **Featured image size (width, height)**
+**Featured image size (width, height)**
 ```php
 <?php echo featuredImgSize($post->ID, 'property'); ?>
 ```
-* **Featured image field (title, alt, etc...)**
+**Featured image field (title, alt, etc...)**
 ```php
 <?php echo featuredImgField($post->ID, 'image_field_slug'); ?>
 ```
@@ -189,47 +189,47 @@ The code snippets below are to use inside query posts or pages.
 # Site Stuff
 The code snippets below are from main Wordpress data.
 
-* **Home URL**
+**Home URL**
 ```php
 <?php echo get_home_url(); ?>
 ```
-* **Main URL**
+**Main URL**
 ```php
 <?php echo get_bloginfo('url'); ?>
 ```
-* **Template URL**
+**Template URL**
 ```php
 <?php echo get_bloginfo('template_url'); ?>
 ```
-* **Site language**
+**Site language**
 ```php
 <?php echo get_bloginfo('language'); ?>
 ```
-* **Site title**
+**Site title**
 ```php
 <?php echo get_option('blogname'); ?>
 ```
-* **Site description**
+**Site description**
 ```php
 <?php echo get_option('blogdescription'); ?>
 ```
-* **Site author**
+**Site author**
 ```php
 <?php echo get_option('blogauthor'); ?>
 ```
-* **Custom site keywords**
+**Custom site keywords**
 ```php
 <?php echo get_option('blogkeywords'); ?>
 ```
-* **Custom site nav color**
+**Custom site nav color**
 ```php
 <?php echo get_option('blognavcolor'); ?>
 ```
-* **Custom site nav color (Apple devices)**
+**Custom site nav color (Apple devices)**
 ```php
 <?php echo get_option('blognavcolorapple'); ?>
 ```
-* **Get custom sidebar**
+**Get custom sidebar**
 ```php
 <?php get_sidebar('slug'); ?>
 ```
@@ -336,11 +336,11 @@ function register_custom_menus()
 }
 add_action('init', 'register_custom_menus');
 ```
-Next you should create the menu in **Wordpress -> Apperance -> Menus**, create a menu name like _Main Menu_ and add their pages. After call it in your template like this:
+Next you should create the menu in **Wordpress -> Apperance -> Menus**, create a menu name like _Main Menu_ and add their pages. After call it in your template like the example below. More info: https://codex.wordpress.org/Plugin_API/Filter_Reference/nav_menu_link_attributes
 ```php
 <?php
 // Menu parameters
-$mainMenuParams = array(
+$main_menu_params = array(
 			'theme_location'	=> 'header-menu',
 			'menu'            	=> 'menu-slug',
 			'menu_class'      	=> 'menu',
@@ -360,17 +360,23 @@ $mainMenuParams = array(
 			);
 
 // Menu function
-$mainMenuGet = wp_nav_menu($mainMenuParams);
+$main_menu_get = wp_nav_menu($main_menu_params);
 
-//Menu ul and li replaced by div tags (optional)
-$mainMenuGet = preg_replace('/<ul|<li/', '<div', $mainMenuGet);
-$mainMenuGet = preg_replace('/<\/ul|<\/li/', '</div', $mainMenuGet);
+// Menu links filters (optional)
+// add_filter('nav_menu_link_attributes', function($atts, $item, $args){
+// 	$atts['class'] = 'something';
+// 	return $atts;
+// }, 100, 1);
+
+// Menu ul and li replaced by div tags (optional)
+// $main_menu_get = preg_replace('/<ul|<li/', '<div', $main_menu_get);
+// $main_menu_get = preg_replace('/<\/ul|<\/li/', '</div', $main_menu_get);
 
 // Menu remove spaces between tags (optional)
-$mainMenuGet = preg_replace('/(\>)\s*(\<)/m', '$1$2', $mainMenuGet);
+// $main_menu_get = preg_replace('/(\>)\s*(\<)/m', '$1$2', $main_menu_get);
 
 // Show menu
-echo $mainMenuGet;
+echo $main_menu_get;
 ?>
 ```
 # More Function Snippets
