@@ -657,7 +657,7 @@ class custom_widget_1 extends WP_Widget
 		echo $args['before_widget'];
 		
 		// Parse custom field data
-		$custom_field = get_sub_field('custom_field_slug', $widget_id);
+		$custom_field = get_field('custom_field_slug', $widget_id);
 		
 		echo $custom_field;
 		
