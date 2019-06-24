@@ -1,22 +1,18 @@
 **Website Base**
 * [[Home|home]]
-* [[Overview|overview]]
+* [[Requirements|requirements]]
 
-**Standalone**
-* [[Configuration|standalone-configuration]]
-  * [[Main|standalone-main]]
-  * [[Htaccess|standalone-htaccess]]
-* [[Layout Overview|standalone-layout-overview]]
+**Custom Utilities**
+* [[PHP|custom-php]]
+* [[JS/jQuery|custom-js]]
+* [[CSS|custom-css]]
 
 **Wordpress**
-* [[Configuration|wordpress-configuration]]
-  * [[Main|wordpress-main]]
-  * [[Htaccess|wordpress-htaccess]]
-* [[Layout Overview|wordpress-layout-overview]]
-* [[Plugin Usage|wordpress-plugin-usage]]
+* [[Custom Functions|custom-wordpress]]
+* [[Plugins Usage|wordpress-plugins]]
 
-**Utilities**
-* [[CSS|css-utilities]]
-* [[JS|js-utilities]]
-* [[PHP|php-utilities]]
-* [[Wordpress|wordpress-utilities]]
+**Basic Guides**
+* [[PHP|php-guide]]
+* [[JS/jQuery|js-guide]]
+* [[Wordpress|wordpress-guide]]
+* [[Bootstrap|bootstrap-guide]]
