@@ -30,7 +30,7 @@ A customizable, modular, responsive, gallery plugin for jQuery. Below you will f
 ...
 </div>
 ```
-## Gallery Mode Custom
+# Gallery Mode Custom
 
 This mode allows to improve the way to show paged galleries executing custom functions when you get the first or last page.
 
