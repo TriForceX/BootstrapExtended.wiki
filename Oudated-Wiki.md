@@ -1,3 +1,220 @@
+# CSS for JS Paginator
+
+```css
+/* JS Paginator */
+.JSpaginator {
+	width: 100%;
+	height: 50px;
+	float: left;
+	display: table;
+}
+.JSpaginator .JSpageItems {
+	display: table-cell;
+	vertical-align: middle;
+	text-align: center;
+}
+.JSpaginator .JSpageItems .JSpageGroup {
+	display: inline;
+}
+.JSpaginator .JSpageItems .JSpageGroup.JSpageGroupPrev:after,
+.JSpaginator .JSpageItems .JSpageGroup.JSpageGroupNext:before{
+	content: '•••';
+	vertical-align: bottom;
+}
+.JSpaginator .JSpageItems a,
+.JSpaginator .JSpageItems a:hover,
+.JSpaginator .JSpageItems a:visited {
+	display: none;
+	color: gray;
+	font-size: 24px;
+	font-family: 'OpenSans';
+	vertical-align: middle;
+	padding: 5px 8px;
+	cursor: pointer;
+}
+.JSpaginator .JSpageItems .JSpageGroup.JSpageActive a,
+.JSpaginator .JSpageItems .JSpageGroup.JSpageActive a:hover,
+.JSpaginator .JSpageItems .JSpageGroup.JSpageActive a:visited,
+.JSpaginator .JSpageItems .JSpageGroup.JSpageActive a:active {
+	display: inline-block;
+}
+.JSpaginator .JSpageItems a.JSpagePrev,
+.JSpaginator .JSpageItems a.JSpageNext {
+	display: inline-block;
+}
+.JSpaginator .JSpageItems a:hover,
+.JSpaginator .JSpageItems a.JSpageActive {
+	color: red;
+	font-family: 'OpenSans-Semibold';
+}
+.JSpaginator .JSpageItems a .glyphicon {
+	font-size: 15px;
+	vertical-align: middle;
+	margin-top: -7px;
+}
+@media (max-width: $screen-xs-up) 
+{
+	.JSpaginator .JSpageItems a,
+	.JSpaginator .JSpageItems a:hover,
+	.JSpaginator .JSpageItems a:visited,
+	.JSpaginator .JSpageItems a:active,
+	.JSpaginator .JSpageItems span {
+		font-size: 20px;
+	}
+}
+/* JS Paginator */
+```
+
+# jQuery Date Picker
+Basic CSS to edit datepicker style
+
+```css
+/* UI Date Picker Custom */
+.ui-datepicker .ui-datepicker-header {
+	background: red;
+	border-color: red;
+	color: white;
+}
+.ui-datepicker .ui-datepicker-prev span {
+	background: url("$global-url/resources/jquery-ui/css/images/ui-icons_ffffff_256x240.png");
+	background-position: -80px -192px;
+}
+.ui-datepicker .ui-datepicker-next span {
+	background: url("$global-url/resources/jquery-ui/css/images/ui-icons_ffffff_256x240.png");
+	background-position: -48px -192px;
+}
+.ui-datepicker .ui-datepicker-prev-hover span {
+	background: url("$global-url/resources/jquery-ui/css/images/ui-icons_ffffff_256x240.png");
+	background-position: -80px -192px;
+}
+.ui-datepicker .ui-datepicker-next-hover span {
+	background: url("$global-url/resources/jquery-ui/css/images/ui-icons_ffffff_256x240.png");
+	background-position: -48px -192px;
+}
+.ui-state-active, 
+.ui-widget-content .ui-state-active, 
+.ui-widget-header .ui-state-active, 
+a.ui-button:active, 
+.ui-button:active, 
+.ui-button.ui-state-active:hover {
+    border: 1px solid red;
+    background: red;
+    color: black;
+}
+.ui-state-hover, 
+.ui-widget-content .ui-state-hover, 
+.ui-widget-header .ui-state-hover, 
+.ui-state-focus, 
+.ui-widget-content .ui-state-focus, 
+.ui-widget-header .ui-state-focus, 
+.ui-button:hover, 
+.ui-button:focus {
+   border: 1px solid red;
+    background: red;
+    color: white;
+}
+.ui-datepicker .ui-datepicker-prev-hover.ui-state-hover {
+	border: none;
+}
+.ui-datepicker .ui-datepicker-next-hover.ui-state-hover {
+	border: none;
+}
+.ui-datepicker-title select,
+.ui-datepicker-title select option{
+	color: black;
+}
+/* UI Date Picker Custom */
+```
+
+# PHP Code Sections
+If you want to add an extra code in header, footer or anywhere, you can add it using **require_once('resources.php');** avobe **get_header();** _(or include('header.php') in standalone)_ and put the code between them to get it working.
+
+**Note:** By default, _header_ and _footer_ section was created.
+
+```php
+<?php require_once('resources.php'); ?>
+<?php php::section('header','start'); ?>
+<style type="text/css">
+body{
+	background: #FF0000;
+}
+</style>
+<script type="text/javascript">
+	alert("My Alert!");
+</script>
+<?php php::section('header','end'); ?>
+<?php get_header(); ?>
+...
+```
+So, to get this code in the **footer** we use:
+```php
+<?php echo php::section('header','get'); ?>
+```
+
+# Wordpress Overview
+This WordPress setup has been modified to work on **Localhost** and **Production** enviroments, so this package includes modified versions of:
+
+* wp-admin/install.php
+* wp-admin/setup-config.php
+* wp-config-sample.php
+
+Additionally an **htaccess** template was created to generate the final one. _(Some systems may hide this file, disable that before copy)_
+* .htaccess-sample
+
+The default theme installed is:
+* WebsiteBase
+
+English & Spanish are pre-installed including theme translations:
+* wp-content/languages/themes/websitebase-es_ES.mo
+* wp-content/languages/themes/websitebase-es_ES.mo
+
+The base plugins installed are:
+* Admin Menu Editor
+* Advanced Custom Fields
+* Antispam Bee
+* Classic Editor
+* Custom Post Type UI
+* Enhaced Context Help
+* Gutenberg Editor
+* Loco Translate
+* Login reCaptcha
+* Mail SMTP
+* Migrate DB
+* Resize Image After Upload
+* Simple Custom Post Order
+* Simple History
+* TinyMCE
+* User Role Editor
+
+# Install
+Simply load the website folder _(wordpress)_ on **Localhost** and **Production**, and follow the installation steps. You will be notified about the data required to setup WordPress. If you install on **Localhost** enviroment, you can leave the **Production** not filled and viceversa, and edit them later _(in wp-config.php and .htaccess files)_.
+
+The setup will require the next data:
+* Database name (local server)
+* Database username (local server)
+* Database password (local server)
+* Database host (local server)
+* Main directory (local server)
+* Database name (production server)
+* Database username (production server)
+* Database password (production server)
+* Database host (production server)
+* Main directory (production server)
+* Table prefix (if you want to run more than one WordPress in a single database)
+* Cron jobs (disable scheduled tasks in order to automate things like posts, updates, etc...)
+* Force https (forces https protocol on production domain)
+* Force www (forces www on production domain)
+
+_**Note:** Is recommended to create the database in `utf8mb4_unicode_ci` collation._
+
+# Migrate DB
+This project uses a custom _CSS & JS Rebuild Method_ so you need to track **Serialized URL's**. To do that you can use this plugin to replace all URL's.
+
+Is important to prepend **http** or **https** to _localhost & production_ URL.
+For example: `http://localhost/wordpress` to `http://mywebsite.com`
+
+![migrate-db-example](https://i.imgur.com/WEiRGXd.png)
+
 # Basic query
 Simple query to get data from a post or page. You can append more arguments inline using **&** symbol like **&variable=value**.
 ```php
