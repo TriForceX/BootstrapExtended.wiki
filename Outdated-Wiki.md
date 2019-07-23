@@ -1,4 +1,25 @@
-**Note:** This wiki is for the lastest oudated branch (Bootstrap 4.2.1 / WordPress 5.0.3)
+This wiki is for the lastest oudated branch (Bootstrap 4.2.1 / WordPress 5.0.3). The list of plugin used is:
+
+- [BootBox JS](http://bootboxjs.com/)
+- [Clipboard JS](https://clipboardjs.com/)
+- [Data Tables](https://datatables.net/examples/styling/bootstrap4)
+- [Font Awesome](https://fontawesome.com/start)
+- [Holder JS](http://holderjs.com/)
+- [Hover CSS](http://ianlunn.github.io/Hover/)
+- [Images Loaded](https://imagesloaded.desandro.com)
+- [jQuery Browser](https://github.com/pupunzi/jquery.mb.browser)
+- [jQuery Cookie](https://github.com/js-cookie/js-cookie)
+- [jQuery Fullscreen](https://github.com/kayahr/jquery-fullscreen-plugin)
+- [jQuery Rotate](http://jqueryrotate.com/)
+- [jQuery UI](https://jqueryui.com/)
+- [Light Gallery](http://sachinchoolur.github.io/lightGallery/)
+- [Masonry JS](https://masonry.desandro.com/)
+- [Moment JS](https://momentjs.com/)
+- [PHP Mailer](https://github.com/PHPMailer/PHPMailer/)
+- [Popper](https://popper.js.org/)
+- [Tempus Dominus](https://tempusdominus.github.io/bootstrap-4/)
+- [TinyMCE](https://www.tiny.cloud/)
+- [Touch Swipe](http://labs.rampinteractive.co.uk/touchSwipe/demos/)
 
 # Light Gallery Custom
 
