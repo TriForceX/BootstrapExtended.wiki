@@ -609,8 +609,8 @@ carousel-control-fixed |	Disable the left and right controls width with percenta
 
 You can take a look for more carousel examples clicking here https://getbootstrap.com/docs/4.1/components/carousel/
 
-
 # Wordpress Overview
+
 This WordPress setup has been modified to work on **Localhost** and **Production** enviroments, so this package includes modified versions of:
 
 * wp-admin/install.php
@@ -645,7 +645,7 @@ The base plugins installed are:
 * TinyMCE
 * User Role Editor
 
-# Install
+## Install
 Simply load the website folder _(wordpress)_ on **Localhost** and **Production**, and follow the installation steps. You will be notified about the data required to setup WordPress. If you install on **Localhost** enviroment, you can leave the **Production** not filled and viceversa, and edit them later _(in wp-config.php and .htaccess files)_.
 
 The setup will require the next data:
@@ -666,15 +666,7 @@ The setup will require the next data:
 
 _**Note:** Is recommended to create the database in `utf8mb4_unicode_ci` collation._
 
-# Migrate DB
-This project uses a custom _CSS & JS Rebuild Method_ so you need to track **Serialized URL's**. To do that you can use this plugin to replace all URL's.
-
-Is important to prepend **http** or **https** to _localhost & production_ URL.
-For example: `http://localhost/wordpress` to `http://mywebsite.com`
-
-![migrate-db-example](https://i.imgur.com/WEiRGXd.png)
-
-# Basic query
+## Basic query
 Simple query to get data from a post or page. You can append more arguments inline using **&** symbol like **&variable=value**.
 ```php
 <?php 
@@ -689,7 +681,7 @@ endwhile;
 ?>
 ```
 
-# Basic query + empty posts
+## Basic query + empty posts
 If you want to add a place to show when there's no content _(posts)_ you need add the **_have_posts()_** conditional between the **_while_**. For example:
 ```php
 <?php 
@@ -712,7 +704,7 @@ endif;
 ?>
 ```
 
-# Advanced query
+## Advanced query
 Query to get data from a post or page. You can add more arguments in **$my_query_args** array.
 ```php
 <?php 
@@ -729,7 +721,7 @@ endwhile;
 ?>
 ```
 
-# Advanced query + paged
+## Advanced query + paged
 Same query as above but enables pagination feature.
 ```php
 <?php 
@@ -787,7 +779,7 @@ function custom_posts_per_page($query)
 add_filter('pre_get_posts', 'custom_posts_per_page');
 ```
 
-# Single content
+## Single content
 Code to get content from single posts or pages.
 ```php
 <?php if(have_posts()) : while (have_posts()) : the_post(); ?>
@@ -797,7 +789,7 @@ Code to get content from single posts or pages.
 <?php endwhile; else: endif; ?>
 ```
 
-# Content Stuff
+## Content Stuff
 The code snippets below are to use inside query posts or pages.
 
 **Post title**
@@ -862,7 +854,7 @@ The code snippets below are to use inside query posts or pages.
 ```
 
 
-# Site Stuff
+## Site Stuff
 The code snippets below are from main Wordpress data.
 
 **Home URL**
@@ -910,7 +902,7 @@ The code snippets below are from main Wordpress data.
 <?php get_sidebar('slug'); ?>
 ```
 
-# Custom Sidebar
+## Custom Sidebar
 You have to add the sidebar through **functions.php** to create the sidebar.
 ```php
 //Register widgets and sidebars
@@ -957,7 +949,7 @@ Basic code to share posts on social networks.
 </a>
 ```
 
-# Custom taxonomy query + empty taxonomies
+## Custom taxonomy query + empty taxonomies
 Basic code to get all taxonomy list.
 ```php
 <?php
@@ -998,7 +990,7 @@ endif;
 ?>
 ```
 
-# Custom nav menu
+## Custom nav menu
 Basic code to get a nav menu. First you have to add the main widget function to create one (in functions.php):
 ```php
 //Register custom menus
@@ -1055,7 +1047,7 @@ $main_menu_get = wp_nav_menu($main_menu_params);
 echo $main_menu_get;
 ?>
 ```
-# More Function Snippets
+## More Function Snippets
 The code snippets below are to use inside **functions.php** Some of them need to be use with this **websitebase** project due to custom functions created in this theme.
 
 ### Enable post support
@@ -1802,7 +1794,42 @@ function custom_post_type_1()
 add_action('init', 'custom_post_type_1', 0);
 ```
 
-# CSS for JS Paginator
+## Migrate DB
+This project uses a custom _CSS & JS Rebuild Method_ so you need to track **Serialized URL's**. To do that you can use this plugin to replace all URL's.
+
+Is important to prepend **http** or **https** to _localhost & production_ URL.
+For example: `http://localhost/wordpress` to `http://mywebsite.com`
+
+![migrate-db-example](https://i.imgur.com/WEiRGXd.png)
+
+# Other PHP, CSS and JS
+
+## Code Sections
+If you want to add an extra code in header, footer or anywhere, you can add it using **require_once('resources.php');** avobe **get_header();** _(or include('header.php') in standalone)_ and put the code between them to get it working.
+
+**Note:** By default, _header_ and _footer_ section was created.
+
+```php
+<?php require_once('resources.php'); ?>
+<?php php::section('header','start'); ?>
+<style type="text/css">
+body{
+	background: #FF0000;
+}
+</style>
+<script type="text/javascript">
+	alert("My Alert!");
+</script>
+<?php php::section('header','end'); ?>
+<?php get_header(); ?>
+...
+```
+So, to get this code in the **footer** we use:
+```php
+<?php echo php::section('header','get'); ?>
+```
+
+## JS Paginator
 Basic CSS to get JS Paginator working properly
 ```css
 /* JS Paginator */
@@ -1869,7 +1896,7 @@ Basic CSS to get JS Paginator working properly
 /* JS Paginator */
 ```
 
-# CSS for jQuery Date Picker
+## jQuery Date Picker
 Basic CSS to edit datepicker style
 
 ```css
@@ -1928,29 +1955,4 @@ a.ui-button:active,
 	color: black;
 }
 /* UI Date Picker Custom */
-```
-
-# PHP Code Sections
-If you want to add an extra code in header, footer or anywhere, you can add it using **require_once('resources.php');** avobe **get_header();** _(or include('header.php') in standalone)_ and put the code between them to get it working.
-
-**Note:** By default, _header_ and _footer_ section was created.
-
-```php
-<?php require_once('resources.php'); ?>
-<?php php::section('header','start'); ?>
-<style type="text/css">
-body{
-	background: #FF0000;
-}
-</style>
-<script type="text/javascript">
-	alert("My Alert!");
-</script>
-<?php php::section('header','end'); ?>
-<?php get_header(); ?>
-...
-```
-So, to get this code in the **footer** we use:
-```php
-<?php echo php::section('header','get'); ?>
 ```
