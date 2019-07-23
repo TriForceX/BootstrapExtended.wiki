@@ -1,5 +1,594 @@
 **Note:** This wiki is for the lastest oudated branch (Bootstrap 4.2.1 / WordPress 5.0.3)
 
+# Light Gallery Custom
+
+A customizable, modular, responsive, gallery plugin for jQuery. Below you will find an improved usage method via data-lg-attributes applied to the main gallery container.
+
+```html
+<div class="JSlightGallery" data-lg-item="auto" data-lg-title="auto" data-lg-thumb="false" data-lg-download="false" data-lg-share="true" data-lg-autoplay="true" data-lg-loop="false" data-lg-gallery="false">
+...
+</div>
+```
+## Gallery Mode Custom
+
+This mode allows to improve the way to show paged galleries executing custom functions when you get the first or last page.
+
+```html
+<div class="JSlightGallery" data-lg-item="auto" data-lg-title="Gallery Title" data-lg-thumb="true" data-lg-download="true" data-lg-share="true" data-lg-autoplay="true" data-lg-loop="false" data-lg-gallery="true" data-lg-page-total="3" data-lg-page-current="1">
+...
+</div>
+```
+
+Name | Description
+----- | -----
+data-lg-item |	Defines which element contains the image url and the thumbnail. If is auto it will takes all <a> tag.
+data-lg-title |	Set a custom title to all images in the gallery. If is auto it will takes all <a> title attribute.
+data-lg-thumb |	Defines if thumbnails will be shown when the gallery is executed.
+data-lg-download |	Enables downloads, the download url will be taken from data-src or href.
+data-lg-autoplay |	Enables autoplay controls.
+data-lg-loop |	When you get the last image it will change to the first image.
+data-lg-share |	Enables social share buttons.
+data-lg-hide-delay |	Delay time (in miliseconds) to hide bars and thumbnails.
+data-lg-gallery |	Show the previous or next page controls inside the gallery. Includes auto redirection.
+data-lg-page-total |	Set the total amount of the gallery pages. This is show or hide the previous or next controls inside the gallery.
+data-lg-page-current |	Set the current active page. This is show or hide the previous or next controls inside the gallery.
+
+For gallery paginator remember to add the previous and next events in the JS to detect which actions will be executed on each case. Take a look in the file extras/example.js for onPrevPageChange.lg and onNextPageChange.lg events examples. For more information click here http://sachinchoolur.github.io/lightGallery/
+
+# Data Tables Plugin
+
+Improve the way to show plain or dynamic HTML tables. Below you will find the usage method via data attributes.
+
+```html
+<table class="table table-striped table-bordered JSdataTables" data-paging="true" data-searching="true" data-info="true" data-ordering="true">
+...
+</table>
+```
+
+Name | 	Description
+data-paging |	Enables a paginator
+data-searching |	Enables a search box to filter results
+data-info |	Show info at the table footer
+data-ordering |	Enables ordering by column
+
+You can take a look on the original project page clicking here https://datatables.net/examples/styling/bootstrap4 for more information, setup and usage.
+
+# Modal Alert Custom
+
+Launch a custom modal box using BootBox features, the function structure is JSmodalAlert(title, text, size, align, animate). You can alternatively set a size and alignment classes like horizontal vertical (For example: right center). For animate options you can choose between true, false or 'alt' for an alternative animation.
+
+```html
+<a onclick="JSmodalAlert('Small Size Box','This is a text shown in a modal box','small','center')">Click Here</a>
+<a onclick="JSmodalAlert('Medium Size Box','This is a text shown in a modal box')">Click Here</a>
+<a onclick="JSmodalAlert('Large Size Box','This is a text shown in a modal box','large')">Click Here</a>
+<a onclick="JSmodalAlert('Extra Large Size Box','This is a text shown in a modal box','extra-large')">Click Here</a>
+```
+
+# Modal Content Custom
+
+Launch a custom modal box using BootBox features, the function shows the content from an element, the structure is JSmodalContent(title, element, size, align, animate). You can alternatively set a size and alignment classes like horizontal vertical (For example: right center). For animate options you can choose between true, false or 'alt' for an alternative animation.
+
+```html
+<div class="JSmodalContentExample d-none">
+	Hello <b>World!</b><br>
+	<i>This is my message in <u>HTML</u> from a hidden element...</i>
+</div>
+<a onclick="JSmodalContent('Small Size Box','.JSmodalContentExample','small')">Click Here</a>
+<a onclick="JSmodalContent('Medium Size Box','.JSmodalContentExample')">Click Here</a>
+<a onclick="JSmodalContent('Large Size Box','.JSmodalContentExample','large')">Click Here</a>
+<a onclick="JSmodalContent('Extra Large Size Box','.JSmodalContentExample','extra-large')">Click Here</a>
+```
+
+# Map Launch Plugin
+
+Show a modal box using BootBox with map options such as Google Maps and Waze. Below you will find an improved usage method via data-map attributes.
+
+```html
+<button type="button" class="btn btn-primary JSmapLaunch" data-map-address="Renato Sánchez 4265, Las Condes, Santiago, Chile" data-map-coords-1="-33.4176466,-70.585256,17" data-map-coords-2="-33.41748,-70.58519,17" data-map-modal-size="small" data-map-modal-align="center">Show Map Launch (Normal & Centered)</button>
+<button type="button" class="btn btn-primary JSmapLaunch" data-map-address="Renato Sánchez 4265, Las Condes, Santiago, Chile" data-map-coords-1="-33.4176466,-70.585256,17" data-map-coords-2="-33.41748,-70.58519,17" data-map-iframe="true">Show Map Launch (With Map)</button>
+```
+
+Name |	Description
+data-map-address |	The map address to search
+data-map-coords-1 |	Desired address coords from Google Maps latitude, longitude, zoom
+data-map-coords-2 |	Desired address coords from Waze latitude, longitude, zoom
+data-map-iframe |	Alternative to show an iframe for Google Maps with true or false
+data-map-modal-size |	Alternative to set modal size classes like small, medium, large or extra-large
+data-map-modal-align |	Alternative to set modal alignment classes like horizontal vertical (For example: right center)
+data-map-modal-animate |	Alternative to change or disable the modal animation. You can choose between true, false or 'alt' for an alternative animation.
+
+# Window Pop-Up Custom
+
+Launch a custom pop-up window via javascript. Below you will find an improved usage method via data-win-attributes.
+
+```html
+<a class="JSwindowPopup" data-win-url="http://getbootstrap.com" data-win-size="640 480" data-win-align="center center" data-win-scroll="yes">Click Here</a>
+<a class="JSwindowPopup" data-win-url="http://getbootstrap.com" data-win-size="320 480" data-win-align="right bottom" data-win-scroll="yes">Click Here</a>
+<a class="JSwindowPopup" data-win-url="http://getbootstrap.com" data-win-size="320 480" data-win-align="left top" data-win-scroll="yes">Click Here</a>
+```
+
+Name |	Description
+data-win-url |	Website URL to show in the pop-up
+data-win-size |	Pop-up width & height, Need to be written in width height
+data-win-align |	Pop-up horizontal & vertical alignment. Need to be written in horizontal veritcal and the values can be left, center or right
+data-win-scroll |	Enable or disable scrollbar in the pop-up
+data-win-modal-size |	Alternative to set error modal size classes like small, medium, large or extra-large
+data-win-modal-align |	Alternative to set error modal alignment classes like horizontal vertical (For example: right center)
+data-win-modal-animate |	Alternative to change or disable the modal animation. You can choose between true, false or 'alt' for an alternative animation.
+
+# Form Validation Custom
+
+Basic validation for forms. The elements validated are input, select, checkbox, radio and textarea. The main function is $(elem).JSvalidateForm(options);
+
+```html
+<form class="JSformExample" novalidate method="post" action="/">
+				<!-- Input text + input group -->
+				<div class="form-group">
+					<label for="example-input-username">User Name</label>
+					<div class="input-group">
+						<div class="input-group-prepend">
+							<span class="input-group-text">
+								<i class="align-self-center fas fa-user"></i>
+							</span>
+						</div>
+						<input type="text" class="form-control" id="example-input-username" name="example-input-username" placeholder="Type your User Name" required>
+						<div class="valid-feedback">
+							Looks good!
+						</div>
+						<div class="invalid-feedback">
+							Please choose a username.
+						</div>
+					</div>
+				</div>
+				<!-- Input text + input group -->
+				<!-- Input text + input group -->
+				<div class="form-group">
+					<label for="example-input-password">Password</label>
+					<div class="input-group">
+						<div class="input-group-prepend">
+							<span class="input-group-text">
+								<i class="align-self-center fas fa-key"></i>
+							</span>
+						</div>
+						<input type="password" class="form-control" id="example-input-password" name="example-input-password" placeholder="Type your Password" required>
+						<div class="valid-feedback">
+							Looks good!
+						</div>
+						<div class="invalid-feedback">
+							Please choose a password.
+						</div>
+					</div>
+				</div>
+				<!-- Input text + input group -->
+				<!-- Input text + optional -->
+				<div class="form-row">
+					<div class="col-12 col-sm-6 mb-3">
+						<label for="example-input-firstname">First Name</label>
+						<input type="text" class="form-control" id="example-input-firstname" name="example-input-firstname" placeholder="Type your First Name" required>
+						<div class="valid-feedback">
+							Looks good!
+						</div>
+						<div class="invalid-feedback">
+							Please choose a first name.
+						</div>
+					</div>
+					<div class="col-12 col-sm-6 mb-3">
+						<label for="example-input-lastname">Last Name</label>
+						<input type="text" class="form-control" id="example-input-lastname" name="example-input-lastname" placeholder="Type your Last Name (Optional)">
+						<div class="valid-feedback">
+							Looks good!
+						</div>
+						<div class="invalid-feedback">
+							Please choose a last name.
+						</div>
+					</div>
+				</div>
+				<!-- Input text + optional -->
+				<!-- Input email + input Tel -->
+				<div class="form-row">
+					<div class="col-12 col-sm-6 mb-3">
+						<label for="example-input-email">E-Mail address</label>
+						<input type="email" class="form-control" id="example-input-email" name="example-input-email" placeholder="Type your E-Mail" required>
+						<div class="valid-feedback">
+							Looks good!
+						</div>
+						<div class="invalid-feedback">
+							Please choose an email.
+						</div>
+						<div class="warning-feedback">
+							Please type a valid e-mail with @ and a domain.
+						</div>
+					</div>
+					<div class="col-12 col-sm-6 mb-3">
+						<label for="example-input-tel">Phone Number</label>
+						<input type="tel" class="form-control" id="example-input-tel" name="example-input-tel" placeholder="Type your Phone Number" required>
+						<div class="valid-feedback">
+							Looks good!
+						</div>
+						<div class="invalid-feedback">
+							Please choose a phone number.
+						</div>
+					</div>
+				</div>
+				<!-- Input email + input Tel -->
+				<!-- Input group + form row -->
+				<div class="form-row">
+					<div class="col-12">
+						<label for="example-social-url">Social Networks</label>
+					</div>
+					<div class="col-12 col-sm-6 mb-3">
+						<div class="input-group">
+							<div class="input-group-prepend">
+								<span class="input-group-text">
+									<i class="align-self-center fab fa-facebook"></i>
+								</span>
+							</div>
+							<input type="text" class="form-control" id="example-social-facebook" name="example-social-facebook" placeholder="Type your Facebook User Name" required>
+							<div class="valid-feedback">
+								Looks good!
+							</div>
+							<div class="invalid-feedback">
+								Please choose a Facebook username.
+							</div>
+						</div>
+					</div>
+					<div class="col-12 col-sm-6 mb-3">
+						<div class="input-group">
+							<div class="input-group-prepend">
+								<span class="input-group-text">
+									<i class="align-self-center fab fa-twitter"></i>
+								</span>
+							</div>
+							<input type="text" class="form-control" id="example-social-twitter" name="example-social-twitter" placeholder="Type your Twitter User Name" required>
+							<div class="valid-feedback">
+								Looks good!
+							</div>
+							<div class="invalid-feedback">
+								Please choose a Twitter username.
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- Input group + form row -->
+				<!-- Input num -->
+				<div class="form-group">
+					<label for="example-input-age">Age</label>
+					<input type="number" step="any" class="form-control" id="example-input-age" name="example-input-age" placeholder="Type your Age" required>
+					<div class="valid-feedback">
+						Looks good!
+					</div>
+					<div class="invalid-feedback">
+						Please choose an age.
+					</div>
+				</div>
+				<!-- Input num -->
+				<!-- Custom input (validation) -->
+				<div class="form-group">
+					<label for="example-input-custom">Custom Input</label>
+					<input type="text" class="form-control" id="example-input-custom" name="example-input-custom" placeholder="Type the word 'Custom'" required>
+					<div class="valid-feedback">
+						Looks good!
+					</div>
+					<div class="invalid-feedback">
+						Please fill the field.
+					</div>
+					<div class="warning-feedback">
+						Please type "Custom" (without quotes).
+					</div>
+				</div>
+				<!-- Custom input (validation) -->
+				<!-- Select -->
+				<div class="form-group has-feedback">
+					<label for="example-select">Select Item</label>
+					<select class="custom-select" id="example-select" name="example-select" required>
+						<option value="" selected="true">Select an item</option>
+						<option value="1">Item 1</option>
+						<option value="2">Item 2</option>
+						<option value="3">Item 3</option>
+						<option value="4">Item 4</option>
+						<option value="">Item 5 (Empty value)</option>
+					</select>
+					<div class="valid-feedback">
+						Looks good!
+					</div>
+					<div class="invalid-feedback">
+						Please choose an option.
+					</div>
+					<div class="warning-feedback">
+						Please choose an option with a filled value.
+					</div>
+				</div>
+				<!-- Select -->
+				<!-- Text area -->
+				<div class="form-group">
+					<label for="example-textarea">Message</label>
+					<textarea class="form-control textarea-no-resize" rows="3" id="example-textarea" name="example-textarea" placeholder="Write a Message" required></textarea>
+					<div class="valid-feedback">
+						Looks good!
+					</div>
+					<div class="invalid-feedback">
+						Please write a message.
+					</div>
+					<div class="warning-feedback">
+						Please dont fill with blank spaces.
+					</div>
+				</div>
+				<!-- Text area -->
+				<!-- Input file -->
+				<div class="form-group">
+					<label for="example-file">Select File</label>
+					<div class="custom-file">
+						<input type="file" class="custom-file-input" id="example-file" lang="en" placeholder="Select File" autocomplete="off" required>
+						<label class="custom-file-label" for="example-file">Select File</label>
+						<div class="valid-feedback">
+							Looks good!
+						</div>
+						<div class="invalid-feedback">
+							Please select a file.
+						</div>
+					</div>
+				</div>
+				<!-- Input file -->
+				<!-- Input range -->
+				<div class="form-group">
+					<label for="example-range">Example range</label>
+					<input type="range" class="custom-range" min="0" max="5" step="0.5" id="example-range">
+				</div>
+				<!-- Input range -->
+				<!-- Input checkbox -->
+				<div class="form-group form-group-checkbox">
+					<label for="example-checkbox-single">Checkbox Single</label>
+					<!-- Checkbox -->
+					<div class="custom-control custom-checkbox">
+						<input type="checkbox" class="custom-control-input" id="example-checkbox-single" name="example-checkbox-single" autocomplete="off" required>
+						<label class="custom-control-label" for="example-checkbox-single">Single checkbox</label>
+						<div class="valid-feedback">
+							Looks good!
+						</div>
+						<div class="invalid-feedback">
+							Please check an option.
+						</div>
+					</div>
+					<!-- Checkbox -->
+				</div>
+				<!-- Input checkbox -->
+				<!-- Input checkbox group -->
+				<div class="form-group form-group-checkbox">
+					<label for="example-checkbox-group-1">Checkbox Group</label>
+					<!-- Checkbox -->
+					<div class="custom-control custom-checkbox">
+						<input type="checkbox" class="custom-control-input" id="example-checkbox-group-1" name="example-checkbox-group-1" autocomplete="off" required>
+						<label class="custom-control-label" for="example-checkbox-group-1">Group checkbox 1</label>
+					</div>
+					<div class="custom-control custom-checkbox">
+						<input type="checkbox" class="custom-control-input" id="example-checkbox-group-2" name="example-checkbox-group-2" autocomplete="off" required>
+						<label class="custom-control-label" for="example-checkbox-group-2">Group checkbox 2</label>
+					</div>
+					<div class="custom-control custom-checkbox">
+						<input type="checkbox" class="custom-control-input" id="example-checkbox-group-3" name="example-checkbox-group-3" autocomplete="off" required>
+						<label class="custom-control-label" for="example-checkbox-group-3">Group checkbox 3</label>
+					</div>
+					<div class="custom-control custom-checkbox">
+						<input type="checkbox" class="custom-control-input" id="example-checkbox-group-4" name="example-checkbox-group-4" autocomplete="off" required>
+						<label class="custom-control-label" for="example-checkbox-group-4">Group checkbox 4</label>
+						<div class="valid-feedback">
+							Looks good!
+						</div>
+						<div class="invalid-feedback">
+							Please check an option.
+						</div>
+					</div>
+					<!-- Checkbox -->
+				</div>
+				<!-- Input checkbox group -->
+				<!-- Input checkbox group overflow -->
+				<div class="form-group form-group-checkbox">
+					<label for="example-checkbox-group-a">Checkbox Group Overflow</label>
+					<div class="card">
+						<div class="card-body card-overflow p-2">
+							<!-- Checkbox -->
+							<div class="custom-control custom-checkbox">
+								<input type="checkbox" class="custom-control-input" id="example-checkbox-group-a" name="example-checkbox-group-a" autocomplete="off" required>
+								<label class="custom-control-label" for="example-checkbox-group-a">Group checkbox A</label>
+							</div>
+							<div class="custom-control custom-checkbox">
+								<input type="checkbox" class="custom-control-input" id="example-checkbox-group-b" name="example-checkbox-group-b" autocomplete="off" required>
+								<label class="custom-control-label" for="example-checkbox-group-b">Group checkbox B</label>
+							</div>
+							<div class="custom-control custom-checkbox">
+								<input type="checkbox" class="custom-control-input" id="example-checkbox-group-c" name="example-checkbox-group-c" autocomplete="off" required>
+								<label class="custom-control-label" for="example-checkbox-group-c">Group checkbox C</label>
+							</div>
+							<div class="custom-control custom-checkbox">
+								<input type="checkbox" class="custom-control-input" id="example-checkbox-group-d" name="example-checkbox-group-d" autocomplete="off" required>
+								<label class="custom-control-label" for="example-checkbox-group-d">Group checkbox D</label>
+							</div>
+							<div class="custom-control custom-checkbox">
+								<input type="checkbox" class="custom-control-input" id="example-checkbox-group-e" name="example-checkbox-group-e" autocomplete="off" required>
+								<label class="custom-control-label" for="example-checkbox-group-e">Group checkbox E</label>
+								<div class="valid-feedback">
+									Looks good!
+								</div>
+								<div class="invalid-feedback">
+									Please check an option.
+								</div>
+							</div>
+							<!-- Checkbox -->
+						</div>
+					</div>
+				</div>
+				<!-- Input checkbox group overflow -->
+				<!-- Input radio -->
+				<div class="form-group form-group-radio">
+					<label for="example-radio-single">Radio Group</label>
+					<!-- Radios -->
+					<div class="custom-control custom-radio">
+						<input type="radio" class="custom-control-input" id="example-radio-single-1" name="example-radio-single" autocomplete="off" required>
+						<label class="custom-control-label" for="example-radio-single-1">Radio option 1</label>
+					</div>
+					<div class="custom-control custom-radio">
+						<input type="radio" class="custom-control-input" id="example-radio-single-2" name="example-radio-single" autocomplete="off" required>
+						<label class="custom-control-label" for="example-radio-single-2">Radio option 2</label>
+						<div class="valid-feedback">
+							Looks good!
+						</div>
+						<div class="invalid-feedback">
+							Please choose one of the options.
+						</div>
+					</div>
+					<!-- Radios -->
+				</div>
+				<!-- Input radio -->
+				<!-- Input radio overflow -->
+				<div class="form-group form-group-radio">
+					<label for="example-radio-group-a">Radio Group Overflow</label>
+					<div class="card">
+						<div class="card-body card-overflow p-2">
+							<!-- Radios -->
+							<div class="custom-control custom-radio">
+								<input type="radio" class="custom-control-input" id="example-radio-group-a" name="example-radio-group" autocomplete="off" required>
+								<label class="custom-control-label" for="example-radio-group-a">Radio option A</label>
+							</div>
+							<div class="custom-control custom-radio">
+								<input type="radio" class="custom-control-input" id="example-radio-group-b" name="example-radio-group" autocomplete="off" required>
+								<label class="custom-control-label" for="example-radio-group-b">Radio option B</label>
+							</div>
+							<div class="custom-control custom-radio">
+								<input type="radio" class="custom-control-input" id="example-radio-group-c" name="example-radio-group" autocomplete="off" required>
+								<label class="custom-control-label" for="example-radio-group-c">Radio option C</label>
+							</div>
+							<div class="custom-control custom-radio">
+								<input type="radio" class="custom-control-input" id="example-radio-group-d" name="example-radio-group" autocomplete="off" required>
+								<label class="custom-control-label" for="example-radio-group-d">Radio option D</label>
+							</div>
+							<div class="custom-control custom-radio">
+								<input type="radio" class="custom-control-input" id="example-radio-group-e" name="example-radio-group" autocomplete="off" required>
+								<label class="custom-control-label" for="example-radio-group-e">Radio option E</label>
+								<div class="valid-feedback">
+									Looks good!
+								</div>
+								<div class="invalid-feedback">
+									Please choose one of the options.
+								</div>
+							</div>
+							<!-- Radios -->
+						</div>
+					</div>
+				</div>
+				<!-- Input radio overflow -->
+				<!-- Button checkbox -->
+				<div class="form-group form-group-radio">
+					<label for="example-radio-button-1">Radio Buttons</label>
+					<div class="btn-group btn-group-toggle w-100" data-toggle="buttons">
+						<label class="btn btn-secondary active">
+							<input type="radio" name="example-radio-button" id="example-radio-button-1" autocomplete="off" checked> Option 1
+						</label>
+						<label class="btn btn-secondary">
+							<input type="radio" name="example-radio-button" id="example-radio-button-2" autocomplete="off"> Option 2
+						</label>
+						<label class="btn btn-secondary">
+							<input type="radio" name="example-radio-button" id="example-radio-button-3" autocomplete="off"> Option 3
+						</label>
+					</div>
+				</div>
+				<!-- Button checkbox -->
+				<!-- Submit + reset -->
+				<div class="form-group mb-0">
+					<button type="reset" class="btn btn-danger">Reset</button>
+					<button type="submit" class="btn btn-primary">Submit</button>
+				</div>
+				<!-- Submit + reset -->
+			</form>
+```
+
+```js
+$('.JSformExample').JSvalidateForm({
+	noValidate: '#example-input-lastname',
+	hasConfirm: true,
+	resetSubmit: true,
+	errorStyling: true,
+	errorScroll: true,
+	errorModal: true,
+	modalSize: 'medium',
+	modalAlign: 'top',
+	modalAnimate: true,
+	customValidate: function(result){
+		// Custom function
+		if($('#example-input-custom').val() != 'Custom') 
+		{
+			// Send error
+			result = {'element' : $('#example-input-custom'), 
+				  'error'   : 'Please type "Custom" (without quotes).'};
+		}
+		// Return result
+		return result;
+	},
+	customSubmit: function(){
+		// Custom submit
+		JSmodalAlert('Form Success!', 'The form passed sucessfully! Thanks!');
+	},
+});
+```
+
+# Carousel Custom
+
+Custom classes for Bootstrap carousel. Note: Touch gestures was added (right or left)
+
+```html
+<!-- Carousel -->
+			<div id="carousel-example" class="carousel slide carousel-control-fixed-md carousel-control-hide carousel-control-opacity carousel-indicators-dots carousel-indicators-hide" data-ride="carousel">
+				<ol class="carousel-indicators">
+					<li data-target="#carousel-example" data-slide-to="0" class="active"></li>
+					<li data-target="#carousel-example" data-slide-to="1"></li>
+					<li data-target="#carousel-example" data-slide-to="2"></li>
+				</ol>
+				<div class="carousel-inner">
+					<div class="carousel-item active">
+						<img class="d-block w-100" data-src="holder.js/1140x500/?auto=yes&theme=sky&text=First Slide" alt="First slide">
+					</div>
+					<div class="carousel-item">
+						<img class="d-block w-100" data-src="holder.js/1140x500/?auto=yes&theme=vine&text=Second Slide" alt="Second slide">
+					</div>
+					<div class="carousel-item">
+						<img class="d-block w-100" data-src="holder.js/1140x500/?auto=yes&theme=lava&text=Third Slide" alt="Third slide">
+					</div>
+				</div>
+				<!-- Using BS4 icons -->
+				<!--<a class="carousel-control-prev" href="#carousel-example" role="button" data-slide="prev">
+					<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+					<span class="sr-only">Previous</span>
+				</a>
+				<a class="carousel-control-next" href="#carousel-example" role="button" data-slide="next">
+					<span class="carousel-control-next-icon" aria-hidden="true"></span>
+					<span class="sr-only">Next</span>
+				</a>-->
+				<!-- Using BS4 icons -->
+				<!-- Using FA icons -->
+				<a class="carousel-control-prev" href="#carousel-example" role="button" data-slide="prev">
+					<i class="fas fa-angle-left"></i>
+					<span class="sr-only">Previous</span>
+				</a>
+				<a class="carousel-control-next" href="#carousel-example" role="button" data-slide="next">
+					<i class="fas fa-angle-right"></i>
+					<span class="sr-only">Next</span>
+				</a>
+				<!-- Using FA icons -->
+			</div>
+			<!-- Carousel -->
+```
+
+Name |	Description
+carousel-shadows |	Adds shadows to indicators, captions and controls (Only using as Font Awesome icons).
+carousel-indicators-dots |	Change the indicators to dots buttons.
+carousel-indicators-2x |	Increases the height of indicators buttons (it will not work for dots style).
+carousel-indicators-hide |	Hide the indicators controls on small screens.
+carousel-control-opacity |	Removes the hover opacity on left and right controls .
+carousel-control-hide |	Hide the left and right controls on small screens.
+carousel-control-fixed |	Disable the left and right controls width with percentage. To increase sizes add the proper size at the end of class (For example: carousel-control-fixed-lg). Sizes are sm, md, lg and xl.
+
+You can take a look for more carousel examples clicking here https://getbootstrap.com/docs/4.1/components/carousel/
+
+
 # Wordpress Overview
 This WordPress setup has been modified to work on **Localhost** and **Production** enviroments, so this package includes modified versions of:
 
