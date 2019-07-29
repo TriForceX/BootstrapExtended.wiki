@@ -67,6 +67,7 @@ Improve the way to show plain or dynamic HTML tables. Below you will find the us
 ```
 
 Name | 	Description
+----- | -----
 data-paging |	Enables a paginator
 data-searching |	Enables a search box to filter results
 data-info |	Show info at the table footer
@@ -110,6 +111,7 @@ Show a modal box using BootBox with map options such as Google Maps and Waze. Be
 ```
 
 Name |	Description
+----- | -----
 data-map-address |	The map address to search
 data-map-coords-1 |	Desired address coords from Google Maps latitude, longitude, zoom
 data-map-coords-2 |	Desired address coords from Waze latitude, longitude, zoom
@@ -129,6 +131,7 @@ Launch a custom pop-up window via javascript. Below you will find an improved us
 ```
 
 Name |	Description
+----- | -----
 data-win-url |	Website URL to show in the pop-up
 data-win-size |	Pop-up width & height, Need to be written in width height
 data-win-align |	Pop-up horizontal & vertical alignment. Need to be written in horizontal veritcal and the values can be left, center or right
@@ -599,6 +602,7 @@ Custom classes for Bootstrap carousel. Note: Touch gestures was added (right or 
 ```
 
 Name |	Description
+----- | -----
 carousel-shadows |	Adds shadows to indicators, captions and controls (Only using as Font Awesome icons).
 carousel-indicators-dots |	Change the indicators to dots buttons.
 carousel-indicators-2x |	Increases the height of indicators buttons (it will not work for dots style).
