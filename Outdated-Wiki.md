@@ -644,6 +644,7 @@ The base plugins installed are:
 * Login reCaptcha
 * Mail SMTP
 * Migrate DB
+* Radio Buttons for Taxonomies
 * Resize Image After Upload
 * Simple Custom Post Order
 * Simple History
