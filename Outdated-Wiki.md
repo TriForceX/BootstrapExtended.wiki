@@ -1262,6 +1262,17 @@ $customize_theme_panels['custom-panel-1'] = array(
 );
 ```
 
+### Replace filter for no term selected text (Radio Buttons Taxonomies Plugin)
+Info:  https://wordpress.org/plugins/radio-buttons-for-taxonomies
+```php
+// Replace filter for no term selected text, use %s for term name
+function radio_buttons_no_term()
+{
+    return 'No %s';
+}
+add_filter('radio_buttons_for_taxonomies_no_term_selected_text', 'radio_buttons_no_term');
+```
+
 ### Register custom menus
 Info: https://codex.wordpress.org/Function_Reference/register_nav_menus
 ```php
