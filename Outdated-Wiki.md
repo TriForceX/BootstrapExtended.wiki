@@ -1088,6 +1088,20 @@ add_post_type_support('page', 'page-attributes');
 add_post_type_support('page', 'post-formats');
 ```
 
+### Remove adminbar (with role filter)
+Info: https://codex.wordpress.org/Function_Reference/no_admin_bar
+```php
+// Remove admin bar
+function remove_admin_bar() 
+{
+	if(!current_user_can('administrator') && !is_admin()) 
+	{
+		show_admin_bar(false);
+	}
+}
+add_action('after_setup_theme', 'remove_admin_bar');
+```
+
 ### Remove items from adminbar
 Info: https://codex.wordpress.org/Function_Reference/remove_node
 ```php
