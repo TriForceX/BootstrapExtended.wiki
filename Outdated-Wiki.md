@@ -1178,6 +1178,7 @@ add_filter('pre_get_posts', 'custom_posts_per_page');
 
 ### Custom theme mods fields
 Usage: get_theme_mod2('slug');
+Note: If the field is not inside a panel you can set a custom priority adding `'priority' => X`
 ```php
 // Customize Theme Text Field
 $customize_theme_fields['field-text'] = array(
