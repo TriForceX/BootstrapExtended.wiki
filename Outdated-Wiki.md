@@ -678,7 +678,7 @@ _**Note:** Is recommended to create the database in `utf8mb4_unicode_ci` collati
 Simple query to get data from a post or page. You can append more arguments inline using **&** symbol like **&variable=value**.
 ```php
 <?php 
-$my_query = new WP_Query('post_type=custom_post_type_slug&showposts=4');
+$my_query = new WP_Query('pagename=page_slug&showposts=4');
 while($my_query->have_posts()) : $my_query->the_post(); $do_not_duplicate = $post->ID; 
 ?>
 
