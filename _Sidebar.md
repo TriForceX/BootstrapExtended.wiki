@@ -1,6 +1,6 @@
 **Website Base**
 * [[Home|home]]
-* [[BS 4.2.1 Wiki|BS-4.2.1-Wiki]]
+* [[BS 4.2.1 Wiki|Bootstrap-4.2.1-Wiki]]
 * [[Requirements|requirements]]
 
 **Custom Utilities**
