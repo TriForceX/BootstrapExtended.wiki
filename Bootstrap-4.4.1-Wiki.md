@@ -1138,6 +1138,7 @@ function remove_dashboard_widgets()
 	remove_meta_box( 'dashboard_primary', 'dashboard', 'side' );   // WordPress blog
 	remove_meta_box( 'dashboard_secondary', 'dashboard', 'side' );   // Other WordPress News
 	remove_meta_box( 'dashboard_activity', 'dashboard', 'normal' ); // Activity
+	remove_meta_box( 'dashboard_site_health', 'dashboard', 'normal' ); // Site Health
 	
 	// Example by user role: Remove 'Simple History' Plugin widget
 	if(!current_user_can('administrator'))
