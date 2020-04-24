@@ -616,7 +616,7 @@ carousel-control-fixed |	Disable the left and right controls width with percenta
 
 You can take a look for more carousel examples clicking here https://getbootstrap.com/docs/4.1/components/carousel/
 
-# Wordpress Overview
+# WordPress Overview
 
 This WordPress setup has been modified to work on **Localhost** and **Production** enviroments, so this package includes modified versions of **wp-load.php** and includes re-routed files for setip:
 
@@ -654,7 +654,7 @@ The base plugins installed are:
 * User Role Editor
 
 ## Install
-Simply load the website folder _(wordpress)_ on **Localhost** and **Production**, and follow the installation steps. You will be notified about the data required to setup WordPress. If you install on **Localhost** enviroment, you can leave the **Production** not filled and viceversa, and edit them later _(in wp-config.php and .htaccess files)_.
+Simply load the website folder _(WordPress)_ on **Localhost** and **Production**, and follow the installation steps. You will be notified about the data required to setup WordPress. If you install on **Localhost** enviroment, you can leave the **Production** not filled and viceversa, and edit them later _(in wp-config.php and .htaccess files)_.
 
 The setup will require the next data:
 * Database name (local server)
