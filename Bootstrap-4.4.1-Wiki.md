@@ -640,7 +640,7 @@ The base plugins installed are:
 * Antispam Bee
 * Classic Editor
 * Custom Post Type UI
-* Enhaced Context Help
+* Enhanced Context Help
 * Gutenberg Editor
 * Loco Translate
 * Login reCaptcha
