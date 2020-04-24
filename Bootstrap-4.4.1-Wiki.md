@@ -1,4 +1,4 @@
-This wiki is for the lastest oudated branch (Bootstrap 4.2.1 / WordPress 5.0.3). The list of plugin used is:
+This wiki is for the lastest oudated branch (Bootstrap 4.4.1 / WordPress 5.4). The list of plugin used is:
 
 - [BootBox JS](http://bootboxjs.com/)
 - [Clipboard JS](https://clipboardjs.com/)
@@ -618,14 +618,14 @@ You can take a look for more carousel examples clicking here https://getbootstra
 
 # Wordpress Overview
 
-This WordPress setup has been modified to work on **Localhost** and **Production** enviroments, so this package includes modified versions of:
+This WordPress setup has been modified to work on **Localhost** and **Production** enviroments, so this package includes modified versions of **wp-load.php** and includes re-routed files for setip:
 
-* wp-admin/install.php
-* wp-admin/setup-config.php
-* wp-config-sample.php
+* wp-admin/install-base.php
+* wp-admin/setup-config-base.php
+* wp-config-base.php
 
 Additionally an **htaccess** template was created to generate the final one. _(Some systems may hide this file, disable that before copy)_
-* .htaccess-sample
+* .htaccess-base
 
 The default theme installed is:
 * WebsiteBase
