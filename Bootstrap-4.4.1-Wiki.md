@@ -1829,6 +1829,27 @@ function custom_post_type_1()
 add_action('init', 'custom_post_type_1', 0);
 ```
 
+## Radio buttons terms custom text
+```php
+// Replace filter for no term selected text, use %s for term name
+function radio_buttons_no_term()
+{
+    return 'No category';
+}
+add_filter('radio_buttons_for_taxonomies_no_term_selected_text', 'radio_buttons_no_term');
+```
+
+## Tiny MCE custom formats
+```php
+// Modify TinyMCE editor formats
+function tiny_mce_remove_unused_formats( $initFormats ) {
+    // Add block format elements you want to show in dropdown
+    $initFormats['block_formats'] = 'Paragraph=p;Heading 6=h6;Heading 5=h5;Heading 4=h4;Heading 3=h3;Heading 2=h2;Heading 1=h1';
+    return $initFormats;
+}
+add_filter('tiny_mce_before_init', 'tiny_mce_remove_unused_formats');
+```
+
 ## Migrate DB
 This project uses a custom _CSS & JS Rebuild Method_ so you need to track **Serialized URL's**. To do that you can use this plugin to replace all URL's.
 
