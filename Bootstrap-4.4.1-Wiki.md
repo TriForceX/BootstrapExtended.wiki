@@ -1850,6 +1850,7 @@ function tiny_mce_remove_unused_formats( $initFormats ) {
 add_filter('tiny_mce_before_init', 'tiny_mce_remove_unused_formats');
 ```
 ## WP custom text strings
+**Note:** If you need to filter a translation with context, use `gettext_with_context` filter:
 ```php
 // Replace WP text strings
 function custom_filter_gettext( $translated, $original, $domain ) 
