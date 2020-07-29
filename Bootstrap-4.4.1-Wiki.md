@@ -1849,6 +1849,20 @@ function tiny_mce_remove_unused_formats( $initFormats ) {
 }
 add_filter('tiny_mce_before_init', 'tiny_mce_remove_unused_formats');
 ```
+## WP custom text strings
+```php
+// Replace WP text strings
+function custom_filter_gettext( $translated, $original, $domain ) 
+{
+    // Use the text string exactly as it is in the translation file (add %s for values)
+    if ( $translated == 'Category: %s' ) {
+        $translated = 'My Category: %s';
+    }
+
+    return $translated;
+}
+add_filter('gettext', 'custom_filter_gettext', 10, 3 );
+```
 
 ## Migrate DB
 This project uses a custom _CSS & JS Rebuild Method_ so you need to track **Serialized URL's**. To do that you can use this plugin to replace all URL's.
