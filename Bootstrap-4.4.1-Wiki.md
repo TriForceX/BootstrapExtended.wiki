@@ -1855,7 +1855,8 @@ add_filter('tiny_mce_before_init', 'tiny_mce_remove_unused_formats');
 function custom_filter_gettext( $translated, $original, $domain ) 
 {
     // Use the text string exactly as it is in the translation file (add %s for values)
-    if ( $translated == 'Category: %s' ) {
+    if ($translated == 'Category: %s') 
+    {
         $translated = 'My Category: %s';
     }
 
