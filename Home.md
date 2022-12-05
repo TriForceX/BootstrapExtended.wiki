@@ -937,6 +937,7 @@ add_action('widgets_init', 'custom_widgets_init');
 ... Custom Stuff ...
 ```
 
+## Social Share
 Basic code to share posts on social networks.
 ```html
 <!-- Facebook Share -->
