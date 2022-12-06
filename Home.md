@@ -931,10 +931,15 @@ add_action('widgets_init', 'custom_widgets_init');
 ```
 **Note 1:** The next code is a sidebar template in the case you want to use custom code. It should be called **sidebar-example.php**:
 ```php
-<?php dynamic_sidebar('sidebar-example'); ?>
+<?php dynamic_sidebar('example'); ?>
 <?php wp_reset_postdata(); //Use this in case of WP Query usage ?>
 
 ... Custom Stuff ...
+```
+
+And finally call it on the desired file by using:
+```php
+<?php get_sidebar('example'); ?>
 ```
 
 ## Social Share
